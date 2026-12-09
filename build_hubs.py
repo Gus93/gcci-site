@@ -246,7 +246,7 @@ def main():
         </div>
 
 {listen_html}        <h2>Need more than a guide?</h2>
-        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
+        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13049065142">(304) 906-5142</a>. No judgment, and nothing is shared without your say.</p>
 
         <p style="color:var(--quiet);font-size:15px">Other topics: {others}</p>'''
         ld = {"@context": "https://schema.org", "@graph": [
