@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Is my ex tracking my car? What to check and do | GCCI</title>
+  <meta name="description" content="Think your ex is tracking your car? How to check the car app and look for hidden GPS trackers, cut off access safely, and document it for police." />
+  <link rel="canonical" href="https://gcci.io/blog/ex-tracking-my-car-what-to-do/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Is your ex tracking your car? What to check and do" />
+  <meta property="og:description" content="Think your ex is tracking your car? How to check the car app and look for hidden GPS trackers, cut off access safely, and document it for police." />
+  <meta property="og:url" content="https://gcci.io/blog/ex-tracking-my-car-what-to-do/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Is your ex tracking your car? What to check and do" />
+  <meta name="twitter:description" content="Think your ex is tracking your car? How to check the car app and look for hidden GPS trackers, cut off access safely, and document it for police." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Is your ex tracking your car? What to check and do","description":"Think your ex is tracking your car? How to check the car app and look for hidden GPS trackers, cut off access safely, and document it for police.","datePublished":"2026-11-25","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"}},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/blog/ex-tracking-my-car-what-to-do/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/ex-tracking-my-car-what-to-do/"}}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">November 25, 2026 &middot; Digital abuse</div>
+        <h1>Is your ex tracking your car? What to check and do</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+
+        <p>Your ex keeps showing up where you are. The gym on a day you don&rsquo;t usually go, the parking lot outside a friend&rsquo;s place, a text that mentions where you had lunch. You have checked your phone, maybe changed your passwords, and it is still happening. If you are wondering whether your ex is tracking your car, you are not being paranoid for asking. A car is one of the easiest things to track quietly, and it is often the last place people look.</p>
+
+        <p>This post walks through the two ways it usually happens, how to check calmly, and how to cut off access without putting yourself at more risk.</p>
+
+        <h2>The two ways a car gets tracked</h2>
+
+        <p>The first is the car itself. Most newer vehicles come with a companion app from the manufacturer that can show the car&rsquo;s location, trip history, and sometimes let someone lock, unlock, or start it remotely. If your ex set up that account, was added as a driver, or still knows the login, they may be able to see where the car is from their phone without ever touching it. This is especially common when a car was bought together, shared during the relationship, or is still in their name.</p>
+
+        <p>The second is something added to the car. Small GPS trackers plug into the diagnostic port under the dashboard, tuck into the glove box or trunk lining, or attach magnetically under a bumper or wheel well. Bluetooth tags like AirTags get dropped into a seat pocket or console. These need physical access, which an ex often had at some point, even briefly.</p>
+
+        <h2>Before you change anything, think about safety</h2>
+
+        <p>It is natural to want to rip the tracker out or kick them off the app right away. Pause for a moment first. If your ex has been controlling or threatening, suddenly losing access can make them escalate or show up to find out why. It can be safer to plan the cut-off for a moment when you are somewhere they don&rsquo;t know about, or to talk it through with a domestic violence advocate first. In the US, the National Domestic Violence Hotline at <a href="https://www.thehotline.org/" target="_blank" rel="noopener">thehotline.org</a> or 1-800-799-7233 can help you plan this step. If you are in immediate danger, call 911.</p>
+
+        <p>It also helps to write things down before you remove anything: the dates and places they seemed to know about, screenshots of messages that reference your location, and photos of anything you find on the car. That record matters later if you want a protective order or a police report.</p>
+
+        <h2>Checking the car&rsquo;s app and account</h2>
+
+        <p>Find out which app your car&rsquo;s manufacturer uses, then sign in or create your own account. Look for a list of linked users, secondary drivers, or connected phones and remove anyone you don&rsquo;t recognize or no longer want there. Change the account password and turn on two-step verification. Inside the car, check the infotainment screen for paired phones and remove theirs, and look for any location-sharing or connected-services settings.</p>
+
+        <p>If you can&rsquo;t get into the account, or it is registered to your ex, call the manufacturer&rsquo;s connected-services support line directly, using the number on their official website. Tell them plainly that a former partner is using the car&rsquo;s connected features to track you. Some manufacturers have a process for this, and a dealership service department can often help reset the system or disable the telematics unit. If the car is legally in your ex&rsquo;s name, your options through the manufacturer may be limited, and that is worth raising with an advocate or attorney.</p>
+
+        <h2>Checking for a hidden tracker</h2>
+
+        <p>Start with the diagnostic port, usually under the steering column near your knees. A small box plugged in there that you didn&rsquo;t install is worth noting. Then work through the glove box, center console, under the seats, seat-back pockets, the trunk and spare-tire well, and with a flashlight around the bumpers and wheel wells. If you have an iPhone, it may alert you to an unknown AirTag traveling with you, and Android phones can scan for unknown trackers in their safety settings. Our guide on <a href="/blog/is-someone-tracking-me-with-an-airtag/">checking for a hidden AirTag</a> covers that part in more detail.</p>
+
+        <p>If you are not comfortable searching yourself, a trusted mechanic or a car audio installer can do a sweep, and some police departments will look if you are filing a report. If you do find something, photograph it in place before touching it. Whether you remove it right away or hand it to police is a decision to make with your safety plan in mind.</p>
+
+        <h2>Don&rsquo;t forget the phone</h2>
+
+        <p>Sometimes what looks like car tracking is actually location sharing on your phone, a shared family account, or monitoring software. It is worth ruling those out at the same time, and our posts on <a href="/blog/partner-monitoring-my-location-or-accounts-what-to-do/">a partner monitoring your location or accounts</a> and <a href="/blog/is-there-stalkerware-on-my-phone/">checking for stalkerware</a> walk through how.</p>
+
+        <h2>Reporting it and getting protection</h2>
+
+        <p>Tracking someone&rsquo;s vehicle without consent is illegal in many states, and it is often part of a stalking or harassment pattern that police and courts take seriously. The tracker itself, the app&rsquo;s login history, and your notes about times they knew where you were can all support a police report or a protective order. Our guide on <a href="/blog/restraining-order-for-online-harassment/">getting a restraining order for online harassment</a> explains how that process usually works. This isn&rsquo;t legal advice, and the rules vary by state, so an advocate or attorney can tell you what applies where you live.</p>
+
+        <p>Realizing someone has been watching where you go is unsettling, and it can make the whole world feel smaller for a while. You don&rsquo;t have to sort it out all at once. Check, document, cut off access when it is safe, and lean on people who do this every day. You are allowed to drive somewhere without being followed.</p>
+
+        <!-- LISA: strongest spot for one real, anonymized case beat for this scam type -->
+
+        <p class="signature">&mdash; Gus</p>
+
+        <!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/is-someone-tracking-me-with-an-airtag/"><span class="rp-cat">Digital abuse</span><span class="rp-title">Is someone tracking you with a hidden AirTag?</span></a></li>
+            <li><a href="/blog/partner-monitoring-my-location-or-accounts-what-to-do/"><span class="rp-cat">Digital abuse</span><span class="rp-title">Is your partner monitoring your phone or accounts?</span></a></li>
+            <li><a href="/blog/is-there-stalkerware-on-my-phone/"><span class="rp-cat">Digital abuse</span><span class="rp-title">How to tell if there is stalkerware on your phone</span></a></li>
+            <li><a href="/blog/someone-controlling-my-smart-home-devices-what-to-do/"><span class="rp-cat">Digital abuse</span><span class="rp-title">Someone is controlling your smart home devices: what to do</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/">Home &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
