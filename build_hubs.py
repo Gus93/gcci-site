@@ -128,6 +128,10 @@ HUBS = [
 ]
 
 
+PODCAST_URL = "https://podcasts.apple.com/us/podcast/rexxfield-investigates/id1881674780"
+LISTEN = {'sextortion-and-image-abuse': ['How to Talk to Kids About Sextortion', 'Trapped Online: The Reality of Sextortion'], 'crypto-scams': ['Scams, Psychology, and Survival: Inside the Minds of Victims and Scammers', 'Why Scam Victims Refuse to Report the Crime'], 'online-harassment-and-stalking': ['Behind the Screen: How Rexxfield Tracks Anonymous Harassers, Online Scammers, and Sextortion'], 'impersonation-and-catfishing': ['Behind the Screen: How Rexxfield Tracks Anonymous Harassers, Online Scammers, and Sextortion'], 'imposter-calls-and-texts': ['Scams Aren’t an Intelligence Test: Stop, Step Out, and Verify with Beth Andress'], 'money-and-shopping-scams': ['Why Scam Victims Refuse to Report the Crime', 'How Banks, Law Enforcement & Threat Intel Teams Fight Modern Scams']}
+
+
 def esc(s):
     return html.escape(html.unescape(s), quote=True)
 
@@ -218,6 +222,17 @@ def main():
         items = sorted(groups[h["slug"]], key=lambda p: p["date"], reverse=True)
         url = f"{SITE}/guides/{h['slug']}/"
         intro = "\n".join(f"        <p>{x}</p>" for x in h["intro"])
+        eps = LISTEN.get(h["slug"], [])
+        listen_html = ""
+        if eps:
+            li = "\n".join(f'          <li><a href="{PODCAST_URL}" target="_blank" rel="noopener">{html.escape(e)}</a></li>' for e in eps)
+            listen_html = f"""        <h2>Related listening</h2>
+        <p>Episodes of <em>Rexxfield Investigates</em>, the podcast from the investigation firm GCCI works alongside:</p>
+        <ul>
+{li}
+        </ul>
+
+"""
         others = " &middot; ".join(f'<a href="/guides/{o["slug"]}/">{o["short"]}</a>' for o in HUBS if o is not h)
         body = f'''        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; {h["short"]}</nav>
         <div class="post-meta">Topic guide &middot; {len(items)} guides</div>
@@ -230,7 +245,7 @@ def main():
 {chr(10).join(card(p) for p in items)}
         </div>
 
-        <h2>Need more than a guide?</h2>
+{listen_html}        <h2>Need more than a guide?</h2>
         <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
 
         <p style="color:var(--quiet);font-size:15px">Other topics: {others}</p>'''
