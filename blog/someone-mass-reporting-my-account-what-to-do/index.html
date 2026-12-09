@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Someone mass reporting your account? What to do | GCCI</title>
+  <meta name="description" content="Your posts are vanishing or your account was suspended after a wave of false reports. How to document it, appeal, and protect your account." />
+  <link rel="canonical" href="https://gcci.io/blog/someone-mass-reporting-my-account-what-to-do/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Someone mass reporting your account? What to do" />
+  <meta property="og:description" content="Your posts are vanishing or your account was suspended after a wave of false reports. How to document it, appeal, and protect your account." />
+  <meta property="og:url" content="https://gcci.io/blog/someone-mass-reporting-my-account-what-to-do/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Someone mass reporting your account? What to do" />
+  <meta name="twitter:description" content="Your posts are vanishing or your account was suspended after a wave of false reports. How to document it, appeal, and protect your account." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Someone mass reporting your account? What to do","description":"Your posts are vanishing or your account was suspended after a wave of false reports. How to document it, appeal, and protect your account.","datePublished":"2026-12-03","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"}},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/blog/someone-mass-reporting-my-account-what-to-do/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/someone-mass-reporting-my-account-what-to-do/"}}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">December 3, 2026 &middot; Online harassment</div>
+        <h1>Someone mass reporting your account? What to do</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+
+        <p>One morning a post you shared months ago is gone, flagged for something it plainly isn&rsquo;t. Then another. Then a notice that your account is restricted, or suspended outright, for &ldquo;repeated violations&rdquo; you can&rsquo;t match to anything you actually did. If the timing lines up with a falling-out, a public disagreement, or someone who has already been harassing you, there is a good chance you are being mass reported &mdash; a group of accounts, or one person running many, filing false reports against you to get the platform to do their harassing for them.</p>
+
+        <p>It is disorienting, because the punishment comes from the platform itself and it can feel like you are the one in trouble. You aren&rsquo;t. This is a known harassment tactic, and there is a calm, methodical way to push back on it.</p>
+
+        <h2>How mass reporting actually works</h2>
+
+        <p>Large platforms handle millions of reports a day, and much of the first pass is automated. A sudden spike of reports against one account or one post can trip a temporary restriction, a removal, or a strike before any human has looked closely. People who organize report campaigns know this. They pick a category that is hard to disprove quickly &mdash; hate speech, impersonation, nudity, a copyright claim &mdash; and pile on until something sticks.</p>
+
+        <p>The reassuring part is that volume alone rarely survives a real review. Reports don&rsquo;t make a post break the rules; they only make it more likely to be looked at. Most wrongful removals from coordinated reporting are reversible, but the appeal is what gets a human to look, so it matters how and when you file it.</p>
+
+        <h2>Signs the reports are coordinated</h2>
+
+        <p>A few patterns point to a campaign rather than a genuine misunderstanding. Several removals land within hours of each other, often on old, unremarkable posts nobody had engaged with for months. The stated reasons don&rsquo;t fit the content, like a vacation photo removed for &ldquo;dangerous organizations.&rdquo; You see a cluster of new or empty accounts following you or viewing your stories just before it starts. Sometimes the person behind it simply can&rsquo;t resist saying so, hinting in a comment or a mutual&rsquo;s post that your account &ldquo;won&rsquo;t be around much longer.&rdquo; Any one of these could be coincidence. Together they tell a story, and that story is worth writing down.</p>
+
+        <h2>Document everything before you appeal</h2>
+
+        <p>Before you start clicking through appeal screens, capture what you have. Screenshot every removal notice, warning, strike, and suspension message with the date and time visible, and save any related emails from the platform. If you can still log in, download a copy of your account data now &mdash; Meta&rsquo;s &ldquo;Download your information,&rdquo; TikTok&rsquo;s data request, and Google Takeout for YouTube all work while the account is restricted but may not once it is fully disabled. That archive protects your photos and messages, and it also preserves the record of what was removed and when.</p>
+
+        <p>If you know or suspect who is behind it, save their posts, the accounts that appeared around the same time, and anything that shows planning, such as a screenshot someone forwards you from a group chat or server. Our guide on <a href="/blog/preserve-evidence/">preserving evidence in the first 24 hours</a> covers how to capture this so it holds up later if you need it for a platform escalation, a police report, or a lawyer.</p>
+
+        <h2>Appeal each decision, calmly and specifically</h2>
+
+        <p>Use the platform&rsquo;s own appeal or &ldquo;disagree with decision&rdquo; option for every single removal and strike, not just the suspension at the end. Each one you leave standing can count against you later. Keep each appeal short and factual: what the content is, why it doesn&rsquo;t violate the cited rule, and that you believe it was targeted by coordinated false reports. Anger is understandable, but it doesn&rsquo;t help a reviewer who is moving fast. Appeals also have deadlines &mdash; for a disabled Meta account the window is generally 180 days &mdash; so don&rsquo;t sit on them.</p>
+
+        <p>If the takedowns are copyright claims, you have a separate and stronger tool. A copyright removal is a legal notice, and in the U.S. the person who filed it had to state it was made in good faith. You can file a counter-notification through the platform if the content is yours, and knowingly false claims carry real legal risk for the person who made them. Keep copies of every claim; repeated bogus ones from the same filer are worth showing to a lawyer.</p>
+
+        <p>One thing to avoid: don&rsquo;t open a new account to get around a suspension while an appeal is pending. Platforms treat that as ban evasion, which can turn a recoverable situation into a permanent one. If your livelihood depends on the account, look for business or creator support channels, which often route to a human faster than the standard flow.</p>
+
+        <h2>Make yourself a harder target</h2>
+
+        <p>While appeals work their way through, reduce what the other side has to aim at. Switch to a private or limited audience setting for a while if your platform allows it, restrict who can comment, mention, or message you, and archive older posts you don&rsquo;t need public. Turn on two-factor authentication and check which devices are logged in, because report campaigns sometimes travel alongside attempts to take over or copy an account. If a lookalike profile of you appears at the same time, our post on <a href="/blog/someone-is-impersonating-me-on-social-media/">what to do when someone is impersonating you</a> walks through getting it removed.</p>
+
+        <h2>When it&rsquo;s part of something bigger</h2>
+
+        <p>Mass reporting is rarely the only thing happening. If the same person is also messaging your friends, posting about you, or reaching out to your workplace, treat it as one harassment campaign and document it that way. Our guide on <a href="/blog/harasser-contacting-my-employer-what-to-do/">what to do if a harasser contacts your employer</a> covers getting ahead of that side of it. If there are threats, or a court order already in place, a police report is reasonable, and the timeline you have been building is exactly what an officer will want to see.</p>
+
+        <p>People often ask whether the accounts behind a report campaign can be identified. Sometimes they can, at least far enough to be useful. Brigades tend to be organized somewhere &mdash; a group chat, a server, a forum thread &mdash; and the accounts that take part often reuse usernames, profile photos, or posting habits that link them back to a smaller number of people, sometimes just one. That kind of mapping won&rsquo;t restore an account by itself, but it can give a platform&rsquo;s escalation team, or an attorney, something concrete to act on instead of a vague complaint.</p>
+
+        <p>Having your account pulled out from under you can feel like losing a part of your life overnight. It is also, in most cases, fixable. Steady documentation and patient, specific appeals are what get it back.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+        <!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/someone-is-impersonating-me-on-social-media/"><span class="rp-cat">Impersonation</span><span class="rp-title">Someone is impersonating you on social media</span></a></li>
+            <li><a href="/blog/social-media-account-hacked-what-to-do/"><span class="rp-cat">Account takeover</span><span class="rp-title">What to do if your social media account was hacked</span></a></li>
+            <li><a href="/blog/harasser-contacting-my-employer-what-to-do/"><span class="rp-cat">Online harassment</span><span class="rp-title">Harasser contacting your employer? What to do</span></a></li>
+            <li><a href="/blog/preserve-evidence/"><span class="rp-cat">How-to guide</span><span class="rp-title">How to Preserve Evidence in the First 24 Hours</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/">Home &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
