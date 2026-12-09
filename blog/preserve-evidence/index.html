@@ -76,6 +76,7 @@
     .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
     h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
     h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    article h3 { margin:26px 0 8px; font-size:19px; line-height:1.35; letter-spacing:-.01em; color:var(--text); }
     p { margin:0 0 18px; color:#ece6d8; }
     ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
     ul li { margin-bottom:8px; }
@@ -103,7 +104,7 @@
       *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Preserve Evidence in the First 24 Hours","description":"A short, practical guide for cybercrime victims: what to capture, how to capture it, and what not to do in the critical first day after realizing you've been targeted.","datePublished":"2026-05-01","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/about"},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/","logo":{"@type":"ImageObject","url":"https://gcci.io/apple-touch-icon.png"}},"url":"https://gcci.io/blog/preserve-evidence/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/preserve-evidence/"},"image":"https://gcci.io/og-image.png","dateModified":"2026-05-01"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Preserve Evidence in the First 24 Hours","description":"A short, practical guide for cybercrime victims: what to capture, how to capture it, and what not to do in the critical first day after realizing you've been targeted.","datePublished":"2026-05-01","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/about"},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/","logo":{"@type":"ImageObject","url":"https://gcci.io/apple-touch-icon.png"}},"url":"https://gcci.io/blog/preserve-evidence/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/preserve-evidence/"},"image":"https://gcci.io/og-image.png","dateModified":"2026-12-09"}</script>
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -159,9 +160,61 @@
 
         <!-- LISA: strongest spot for one real, anonymized case beat for this scam type -- e.g. a case that turned on a saved profile URL and message timestamp a client captured before the account was deleted, which let us tie the handle to a real person weeks later. -->
 
+        <h2>A capture guide by type of evidence</h2>
+
+        <p>Different kinds of evidence break in different ways. A screenshot that works for a chat loses the most useful part of an email. Here is how to capture the common types.</p>
+
+        <h3>Web pages and social profiles</h3>
+
+        <p>On a phone, screenshot the profile with the status bar showing the time, then copy the profile link from the share menu and paste it into your notes. On a computer, keep the address bar in the frame. You can also save the page as a PDF through the browser&rsquo;s print option; with headers and footers turned on, Chrome prints the date and the full URL on every page. A short screen recording that scrolls from the profile into the conversation shows the two belong together.</p>
+
+        <h3>Emails</h3>
+
+        <p>The message you see is only part of the email. The full headers record the servers it passed through, and they are often the most useful thing in it for an investigator. In Gmail, open the message, use the three-dot menu, and choose Show original, which also lets you download the whole message as a file. In Apple Mail, choose View, then Message, then All Headers. In Outlook, look for the message source or message details under the message&rsquo;s more-actions menu. A normal forward does not carry the original headers, so if someone needs the email, send the downloaded file or forward it as an attachment.</p>
+
+        <h3>Chat apps</h3>
+
+        <p>Screenshot first, then export if the app allows it. WhatsApp can export an individual chat, with or without media, from that chat&rsquo;s menu, and Telegram Desktop can export chat history. Facebook and Instagram let you download a copy of your own information, including messages, through Accounts Center. If the chat uses disappearing messages, capture it before anything else, and know that switching the setting off posts a notice the other person can see.</p>
+
+        <h3>Money, files, and voicemails</h3>
+
+        <p>Download bank and card statements as PDFs instead of screenshotting a single line, and copy transaction IDs and crypto transaction hashes as text. Save any photo or document the other person sent by downloading the original file rather than screenshotting it, because the original can carry details a screenshot cannot. Most phones let you share or save a voicemail as an audio file; do that before old messages age out of your mailbox.</p>
+
+        <h2>Keep a simple evidence log</h2>
+
+        <p>An evidence log turns a folder of screenshots into something another person can follow. A spreadsheet, a notes file, or a paper notebook works. Add one line every time you capture something, with:</p>
+
+        <ul>
+          <li>The date and time you captured it</li>
+          <li>What it is, in a few words</li>
+          <li>Where it came from: the platform, account handle, and URL</li>
+          <li>The file name you saved it under</li>
+          <li>Anything you noticed that the file itself does not show</li>
+        </ul>
+
+        <p>A line might read: &ldquo;May 3, 9:40 p.m. &mdash; screenshot of Instagram profile @example_handle, URL copied to notes &mdash; 2026-05-03_profile.png &mdash; display name changed since yesterday.&rdquo; Keep a second copy of the folder and the log on a USB drive or in a cloud account no one else can get into.</p>
+
         <h2>What not to do</h2>
 
         <p>Don&rsquo;t engage with the person to &ldquo;get more information.&rdquo; That tells them you&rsquo;re onto them and gives them a reason to disappear or escalate. Don&rsquo;t delete messages, even if they&rsquo;re upsetting. Don&rsquo;t reset the device. Don&rsquo;t pay anything new in hopes of recovering what was lost&mdash;that&rsquo;s a known follow-up scam.</p>
+
+        <h2>Common questions</h2>
+
+        <h3>Are screenshots enough evidence?</h3>
+
+        <p>They are a strong start, and often enough for a bank, a platform, or a police report. If a matter goes to court, someone may need to show the screenshots are genuine, and that is where the original device, exported files, and your log help. Keep all three rather than relying on the images alone.</p>
+
+        <h3>Will the other person know I took a screenshot?</h3>
+
+        <p>Most apps do not tell anyone. Snapchat does notify the sender when you screenshot a chat or a snap, and Instagram notifies people when you screenshot a disappearing photo or video sent in a direct message. If that worries you, photograph the screen with a second device instead.</p>
+
+        <h3>Should I report the account to the platform first?</h3>
+
+        <p>Capture first, then report. A report can lead to the account or the content being removed, and once it is gone you usually cannot get it back on your own.</p>
+
+        <h3>How long should I keep everything?</h3>
+
+        <p>Until the matter is fully resolved, and then a while longer. Disputes and cases can resurface months later. If it is upsetting to have around, keep it in a folder you never have to open.</p>
 
         <h2>If it&rsquo;s already too late</h2>
 
