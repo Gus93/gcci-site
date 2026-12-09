@@ -237,7 +237,7 @@ def main():
         body = f'''        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; {h["short"]}</nav>
         <div class="post-meta">Topic guide &middot; {len(items)} guides</div>
         <h1>{h["name"]}</h1>
-        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Gus &amp; Co. Cyber Investigations</a></p>
 {intro}
 
         <h2>All {h["short"].lower()} guides</h2>
@@ -252,7 +252,7 @@ def main():
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "CollectionPage", "name": h["title"], "description": html.unescape(h["desc"]), "url": url,
              "isPartOf": {"@type": "WebSite", "name": "GCCI", "url": SITE + "/"},
-             "author": {"@type": "Person", "name": "Lisa Lauer", "url": SITE + "/about"},
+             "author": {"@type": "Organization", "name": "Gus & Co. Cyber Investigations", "url": SITE + "/about"},
              "mainEntity": {"@type": "ItemList", "itemListElement": [
                  {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/blog/{p['slug']}/", "name": html.unescape(p["title"])}
                  for i, p in enumerate(items)]}},
@@ -272,7 +272,7 @@ def main():
     body = f'''        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; Guides</nav>
         <div class="post-meta">Cybercrime help by topic</div>
         <h1>Cybercrime help guides, by topic</h1>
-        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Gus &amp; Co. Cyber Investigations</a></p>
         <p>Every guide here is free, private, and written for the person it is happening to. Pick the topic closest to your situation. Each topic page starts with the first steps that matter most, then lists every guide we have on it.</p>
         <div class="hub-list">
 {cards}
