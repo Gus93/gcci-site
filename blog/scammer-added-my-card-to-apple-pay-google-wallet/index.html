@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scammer added your card to Apple Pay? What to do | GCCI</title>
+  <meta name="description" content="Gave a caller a code and now your card is in a scammer's Apple Pay or Google Wallet? How to shut it off, dispute the charges, and report it." />
+  <link rel="canonical" href="https://gcci.io/blog/scammer-added-my-card-to-apple-pay-google-wallet/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Scammer added your card to Apple Pay? What to do" />
+  <meta property="og:description" content="Gave a caller a code and now your card is in a scammer's Apple Pay or Google Wallet? How to shut it off, dispute the charges, and report it." />
+  <meta property="og:url" content="https://gcci.io/blog/scammer-added-my-card-to-apple-pay-google-wallet/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Scammer added your card to Apple Pay? What to do" />
+  <meta name="twitter:description" content="Gave a caller a code and now your card is in a scammer's Apple Pay or Google Wallet? How to shut it off, dispute the charges, and report it." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Scammer added your card to Apple Pay? What to do","description":"Gave a caller a code and now your card is in a scammer's Apple Pay or Google Wallet? How to shut it off, dispute the charges, and report it.","datePublished":"2026-11-27","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"}},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/blog/scammer-added-my-card-to-apple-pay-google-wallet/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/scammer-added-my-card-to-apple-pay-google-wallet/"}}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">November 27, 2026 &middot; Card fraud</div>
+        <h1>Scammer added your card to Apple Pay? What to do</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+
+        <p>The call sounded like your bank. The caller knew your name, maybe the last four digits of your card, and said there was a suspicious charge they needed to stop. To &ldquo;verify&rdquo; you, they asked you to read back a code that had just arrived by text. You did, because it came from your bank&rsquo;s real number and it felt like the safe thing to do. A little later, charges started showing up that you never made, sometimes in stores you have never visited.</p>
+
+        <p>If that sounds familiar, there is a good chance the scammer used that code to add your card to Apple Pay, Google Wallet, or Samsung Wallet on their own phone. It is a quiet, effective trick, and it catches careful people because every piece of it looks legitimate. The good news is that it can be shut down, and the charges are usually disputable if you move promptly.</p>
+
+        <h2>How the scam actually works</h2>
+
+        <p>When anyone adds a card to a phone wallet, the bank sends a one-time code to the cardholder to confirm it is really them. The scammer already has your card number, often from a data breach, a skimmer, or a fake checkout page. What they lack is that confirmation step. So they start adding your card to their device, your bank sends you the code, and the &ldquo;fraud department&rdquo; on the phone talks you into reading it back. Sometimes the text even says, in plain words, that the code is for adding your card to a digital wallet. Under pressure and on the phone, almost nobody reads that line closely.</p>
+
+        <p>Once the card is in their wallet, they can tap to pay in stores or buy online. Here is the part most people do not know: the wallet does not store your actual card number. It stores a separate digital token tied to their phone. That is why simply cancelling your card does not always cut off the scammer, and why the next step matters.</p>
+
+        <h2>Call your bank and ask about wallet tokens specifically</h2>
+
+        <p>Call the number printed on the back of your card, or the one in your bank&rsquo;s official app, never a number from a text or a callback. Tell them you shared a verification code with someone pretending to be the bank and that you believe your card was added to a digital wallet you do not own. Then ask them directly to remove or deactivate every digital wallet token on the card, not only to freeze the card. Ask them to confirm which devices currently have your card loaded, and to issue a new card number as well.</p>
+
+        <p>Write down the date and time of the call, the name of the person you spoke with, and any reference number. If the representative only offers to freeze the card, it is fine to politely repeat the question about wallet tokens. You are not being difficult; you are closing the actual door the scammer is using.</p>
+
+        <h2>Dispute the charges, even if you shared the code</h2>
+
+        <p>A lot of people hesitate here because they feel they &ldquo;gave permission.&rdquo; You did not authorize those purchases. You were deceived into confirming a step you did not understand, by someone posing as your bank. Ask your bank to open a fraud dispute for each charge you did not make, and follow up in writing through the bank&rsquo;s secure messages or by letter so there is a dated record.</p>
+
+        <p>Credit cards generally give you the strongest protection. Debit cards are covered too, but timing matters more, so report as soon as you notice the charges and keep checking your statements for the next couple of months. If the first answer is a denial, ask for the reasoning in writing and request a review. Our guide on <a href="/blog/unauthorized-charges-on-my-card-what-to-do/">how to dispute unauthorized card charges</a> walks through what to say and how to follow up.</p>
+
+        <h2>Tighten up the rest of your accounts</h2>
+
+        <p>The caller already had some of your details before they phoned, so it is worth assuming they may try again. Change your online banking password, make sure your bank&rsquo;s app shows only your own devices, and turn on transaction alerts so any new charge pings you right away. If the caller asked for anything else, such as your online banking login, a second code, or personal details like your Social Security number, tell the bank that too, and consider placing a free credit freeze with the three bureaus.</p>
+
+        <p>Going forward, one rule covers almost every version of this scam: your bank will never call you and ask you to read a code back to them. If someone does, hang up and call the number on your card yourself. If you are unsure how the scammer reached you in the first place, our piece on <a href="/blog/fake-bank-fraud-alert-text-scam/">fake bank fraud alert texts</a> explains the most common opening move. The same code trick shows up outside banking too, as we cover in <a href="/blog/gave-out-google-voice-verification-code/">what to do if you read back a Google verification code</a>.</p>
+
+        <h2>Report it</h2>
+
+        <p>File a report at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">ReportFraud.ftc.gov</a>, and if your personal information was exposed beyond the card itself, <a href="https://www.identitytheft.gov/" target="_blank" rel="noopener">IdentityTheft.gov</a> will help you build a recovery plan. If the losses are significant or the call was part of a larger scheme, a report at <a href="https://www.ic3.gov/" target="_blank" rel="noopener">IC3.gov</a> puts it on record with the FBI. Keep the text with the code, your call log, and screenshots of the charges. They make every one of these steps easier.</p>
+
+        <p>Be realistic about one thing: wallet fraud is usually run by organized groups, and identifying the individual on the other end of that call is rare. Where your effort pays off is in getting your money back through the bank and making sure the token is gone for good.</p>
+
+        <p>Reading back a code to someone who sounded like your bank is not a failure of common sense. It is exactly what these callers are trained to get. Make the calls above, keep your notes, and give yourself credit for catching it.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+        <!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/unauthorized-charges-on-my-card-what-to-do/"><span class="rp-cat">Card fraud</span><span class="rp-title">Unauthorized card charges: how to dispute them</span></a></li>
+            <li><a href="/blog/fake-bank-fraud-alert-text-scam/"><span class="rp-cat">Impersonation scam</span><span class="rp-title">Is this bank fraud alert text a scam?</span></a></li>
+            <li><a href="/blog/gave-out-google-voice-verification-code/"><span class="rp-cat">Account takeover</span><span class="rp-title">Did you read back a Google verification code?</span></a></li>
+            <li><a href="/blog/fake-customer-service-number-scam/"><span class="rp-cat">Impersonation scam</span><span class="rp-title">Did you call a fake customer service number?</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/">Home &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
