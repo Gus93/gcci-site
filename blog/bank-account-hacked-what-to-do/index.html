@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What to do if your bank account was hacked | GCCI</title>
+  <meta name="description" content="Money moved, a payee appeared, or you&#39;re locked out of online banking. What to do in the first hours after your bank account is hacked." />
+  <link rel="canonical" href="https://gcci.io/blog/bank-account-hacked-what-to-do/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="What to do if your bank account was hacked" />
+  <meta property="og:description" content="Money moved, a payee appeared, or you&#39;re locked out of online banking. What to do in the first hours after your bank account is hacked." />
+  <meta property="og:url" content="https://gcci.io/blog/bank-account-hacked-what-to-do/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What to do if your bank account was hacked" />
+  <meta name="twitter:description" content="Money moved, a payee appeared, or you&#39;re locked out of online banking. What to do in the first hours after your bank account is hacked." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What to do if your bank account was hacked","description":"Money moved, a payee appeared, or you're locked out of online banking. What to do in the first hours after your bank account is hacked.","datePublished":"2026-11-19","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"}},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/blog/bank-account-hacked-what-to-do/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/bank-account-hacked-what-to-do/"}}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">November 19, 2026 &middot; Account takeover</div>
+        <h1>What to do if your bank account was hacked</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+
+        <p>Maybe it was a text from your bank about a transfer you never made. Maybe your password suddenly stopped working, or you logged in and found a payee you have never heard of, a changed email address, or a balance that is hundreds or thousands of dollars lighter than it should be. However you found out, the feeling is the same: something that was supposed to be locked down has been opened by a stranger. If your bank account was hacked, the next few hours matter more than anything that comes after, and most of what helps is calm, ordinary work you can start right now.</p>
+
+        <p>You did not fail some test. Bank account takeovers usually start somewhere else entirely &mdash; a reused password from an old breach, a convincing &ldquo;fraud department&rdquo; call, a hijacked email inbox, or a phone number quietly moved to a criminal&rsquo;s SIM card. Here is where to start.</p>
+
+        <h2>Call the bank first, using a number you trust</h2>
+
+        <p>Turn your debit card over and call the number printed on the back, or type your bank&rsquo;s address into the browser yourself. Do not use a number or link from a text, email, or caller who reached out to you, even if it looks official; a common follow-up trick is a fake &ldquo;fraud team&rdquo; that contacts victims right after a takeover to finish the job. Our post on <a href="/blog/fake-bank-fraud-alert-text-scam/">spotting fake bank fraud alerts</a> covers that pattern.</p>
+
+        <p>When you reach the real bank, say plainly that your account has been taken over and money moved without your permission. Ask them to freeze or lock the account, stop any pending transfers or wires, reset your online banking credentials, sign out every device, and remove anything the intruder added: new payees, linked external accounts, Zelle or other transfer enrollments, and changed phone numbers or email addresses. Write down the date, time, the name of the person you spoke with, and any case or claim number. If they ask you to submit a written fraud claim or affidavit, do it the same day.</p>
+
+        <h2>Why reporting quickly protects your money</h2>
+
+        <p>In the United States, a federal rule called Regulation E covers unauthorized electronic transfers out of consumer bank accounts, such as debit card charges, online transfers, and ATM withdrawals. The protection is strongest when you report fast: notifying your bank within two business days of discovering the problem generally caps your loss at $50, waiting longer can raise that to $500, and if you do not report unauthorized transfers within 60 days of the statement that showed them, you may be left with losses after that point. The <a href="https://www.consumerfinance.gov/" target="_blank" rel="noopener">Consumer Financial Protection Bureau</a> explains these rules in plain language if you want the details. I am not a lawyer, and your bank&rsquo;s process may differ in the specifics, but the takeaway is simple: report today, in writing as well as by phone.</p>
+
+        <p>One honest caveat. If the money left because someone talked you into sending it yourself, banks often treat that as an authorized payment, which is much harder to get back. Report it anyway and describe exactly how the contact happened. If a transfer went through Zelle, our guide on <a href="/blog/zelle-sent-money-to-scammer/">sending money to a scammer on Zelle</a> walks through what to ask for.</p>
+
+        <h2>Close the door they came through</h2>
+
+        <p>Getting your bank password reset does little if the intruder still controls the thing that let them in. Start with your email, since that is where password reset links land; if anything there looks off &mdash; forwarding rules you did not create, recovery details you do not recognize &mdash; follow our steps for <a href="/blog/email-account-hacked-what-to-do/">securing a hacked email account</a>. Then check your phone. If your service dropped out suddenly around the time of the takeover, your number may have been ported or swapped, which lets criminals receive your one-time codes. Call your carrier and ask for a port-out lock or SIM PIN.</p>
+
+        <p>After that, change any password you shared between your bank and other sites, turn on app-based or passkey sign-in where your bank offers it, and run a reputable security scan on any computer you use for banking. If you recently let a &ldquo;support&rdquo; caller onto your computer, treat that machine as compromised until it has been cleaned.</p>
+
+        <h2>Protect the rest of your identity</h2>
+
+        <p>A bank takeover often comes with your name, address, date of birth, and sometimes your Social Security number already in the attacker&rsquo;s hands. Placing a free freeze at all three credit bureaus stops new credit from being opened in your name, and our guide on <a href="/blog/how-to-freeze-your-credit-after-identity-theft/">how to freeze your credit</a> takes about fifteen minutes to follow. You can also request a security freeze with ChexSystems, the screening service many banks use, which makes it harder for someone to open new checking accounts as you.</p>
+
+        <p>Then file a report at <a href="https://www.identitytheft.gov/" target="_blank" rel="noopener">IdentityTheft.gov</a>, which gives you a recovery plan and an FTC identity theft report you can hand to your bank and other companies. If money was stolen, also report it at <a href="https://www.ic3.gov/" target="_blank" rel="noopener">IC3.gov</a>, and consider a local police report if your bank asks for one.</p>
+
+        <h2>The weeks after</h2>
+
+        <p>Keep watching. For a few months, read every statement line by line, keep transaction alerts switched on for any amount, and treat unexpected calls about your account with healthy suspicion. Save screenshots of the unfamiliar payees, login alerts, and messages you received, along with your notes from every call. If the bank denies your claim, that record is what lets you ask for a written explanation and escalate, including through a complaint to the CFPB.</p>
+
+        <p>People sometimes ask whether the person who emptied their account can be found. Sometimes the trail is short &mdash; a reused email, a mule account at another bank, a phone number that ties back to other cases &mdash; and sometimes it runs through overseas accounts and goes cold quickly. Either way, the money is usually recovered through your bank&rsquo;s fraud process rather than by tracking down the thief, which is why reporting fast comes first and investigation second.</p>
+
+        <p>Seeing a stranger inside your bank account is unsettling, and it is normal to feel shaken for a while. You are already doing the right thing by acting on it. Make the call, lock the doors, and take the rest one step at a time.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+        <!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/unauthorized-charges-on-my-card-what-to-do/"><span class="rp-cat">Card fraud</span><span class="rp-title">Unauthorized card charges: how to dispute them</span></a></li>
+            <li><a href="/blog/email-account-hacked-what-to-do/"><span class="rp-cat">Account takeover</span><span class="rp-title">What to do if your email account was hacked</span></a></li>
+            <li><a href="/blog/phone-has-no-service-sim-swap-scam/"><span class="rp-cat">Account takeover</span><span class="rp-title">What to do if your phone suddenly has no service</span></a></li>
+            <li><a href="/blog/how-to-freeze-your-credit-after-identity-theft/"><span class="rp-cat">Identity theft</span><span class="rp-title">How to freeze your credit (it&rsquo;s free and fast)</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/">Home &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
