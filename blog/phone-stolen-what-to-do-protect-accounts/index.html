@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What to do if your phone was stolen | GCCI</title>
+  <meta name="description" content="Your phone was stolen and your email, bank and photos live on it. What to do in the first hour to lock down your accounts, and the scam texts that follow." />
+  <link rel="canonical" href="https://gcci.io/blog/phone-stolen-what-to-do-protect-accounts/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="What to do if your phone was stolen" />
+  <meta property="og:description" content="Your phone was stolen and your email, bank and photos live on it. What to do in the first hour to lock down your accounts, and the scam texts that follow." />
+  <meta property="og:url" content="https://gcci.io/blog/phone-stolen-what-to-do-protect-accounts/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What to do if your phone was stolen" />
+  <meta name="twitter:description" content="Your phone was stolen and your email, bank and photos live on it. What to do in the first hour to lock down your accounts, and the scam texts that follow." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What to do if your phone was stolen","description":"Your phone was stolen and your email, bank and photos live on it. What to do in the first hour to lock down your accounts, and the scam texts that follow.","datePublished":"2026-11-29","author":{"@type":"Person","name":"Lisa Lauer","jobTitle":"Founder & Lead Investigator","worksFor":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"}},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations"},"url":"https://gcci.io/blog/phone-stolen-what-to-do-protect-accounts/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/phone-stolen-what-to-do-protect-accounts/"}}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">November 29, 2026 &middot; Account takeover</div>
+        <h1>What to do if your phone was stolen</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+
+<p>It usually happens in a second. A phone left on a caf&eacute; table, lifted from a bag on a crowded train, or snatched out of your hand on the street. Then the sinking realization: that small device holds your email, your banking apps, your photos, your two-factor codes, and the way everyone reaches you. If your phone was stolen, the phone itself is the smaller loss. What matters now is keeping whoever has it from getting into the accounts it unlocks.</p>
+
+        <p>You can do most of what needs doing in the next hour, from a borrowed phone or a computer. Take a breath. Here is the order that protects you best.</p>
+
+        <h2>Lock it down from another device first</h2>
+
+        <p>Before anything else, sign in from another device and put the phone into lost mode. For an iPhone, that is Find My at icloud.com/find; for Android, it is Google&rsquo;s Find Hub (formerly Find My Device) at google.com/android/find. Lost mode locks the screen, shows a message with a number you can be reached at, and suspends payment cards stored in the wallet. It also lets you see the last known location, which is worth noting for the police but not something to chase yourself. Please don&rsquo;t go to that location to confront anyone. Give it to the officer taking your report and let them decide what to do with it.</p>
+
+        <p>Hold off on remotely erasing the phone until you are sure you won&rsquo;t get it back, because erasing usually ends your ability to see where it is. Once you have given up on recovering it, erase it. Your data is gone from the device, and the activation lock tied to your account stays in place, which makes the phone much less valuable to whoever took it.</p>
+
+        <h2>Call your carrier before the SIM gets used</h2>
+
+        <p>Your phone number is often the master key to everything else, because so many accounts send login codes by text. Call your mobile carrier, report the phone stolen, and ask them to suspend the line and block the device&rsquo;s IMEI so it can&rsquo;t be used on their network. While you have them, ask for a port-out PIN or number lock so no one can move your number to a new SIM. If your number is ever moved without your permission, the steps are the same ones we cover in <a href="/blog/phone-has-no-service-sim-swap-scam/">what to do if your phone suddenly has no service</a>.</p>
+
+        <h2>Secure the accounts that unlock everything else</h2>
+
+        <p>Start with your Apple Account or Google Account, then your main email, because those are the accounts that can reset every other password. From a trusted computer, change the password, review the list of signed-in devices, and remove the stolen phone. If you used a password manager on the phone, change its master password next. Then work outward to banking and payment apps, social media, and anything you used for work.</p>
+
+        <p>Thieves who watched you type your passcode before taking the phone are the real danger here, because a passcode can be enough to change your account password and lock you out. If you notice your account password has already been changed, or recovery details you didn&rsquo;t add have appeared, go straight to the provider&rsquo;s account recovery process and tell them the device was stolen. The sooner you start that process, the better your odds.</p>
+
+        <h2>Call your bank and card issuers</h2>
+
+        <p>Even if your banking apps are protected by Face ID or a fingerprint, call your bank and every card issuer whose cards were on the phone. Ask them to freeze the cards in your digital wallet, flag your accounts for unusual activity, and reset your online banking login. Look over recent transactions with them while you are on the line. Payment apps like Zelle, Venmo, and Cash App deserve the same attention, since transfers sent from them are hard to reverse once they go through.</p>
+
+        <h2>File a police report and save the details</h2>
+
+        <p>A police report won&rsquo;t always bring the phone back, but it gives you a report number that your carrier, insurer, and bank may ask for. Bring the phone&rsquo;s IMEI or serial number, which you can usually find in your Apple or Google account, on the original box, or on your carrier bill. Write down when and where it happened, the last location Find My or Find Hub showed, and any messages or charges you notice afterward. Our guide to <a href="/blog/preserve-evidence/">preserving evidence in the first 24 hours</a> explains how to keep that record clean and useful.</p>
+
+        <h2>Expect the follow-up messages</h2>
+
+        <p>This is the part most people aren&rsquo;t warned about. In the days after a theft, you may get a text or email that looks like it came from Apple or Google, saying your lost phone has been found and asking you to sign in to see its location. The link goes to a fake login page. A locked phone is worth little to a thief, and your account password is what lets them remove the lock and resell it. You might also get a call from someone claiming to be with the carrier or the police, asking you to remove the device from your account. Don&rsquo;t. A real provider will never need your password or ask you to unlock a stolen phone for them. If you already typed your password into one of those pages, our post on <a href="/blog/i-clicked-a-phishing-link-what-to-do/">what to do after clicking a phishing link</a> walks through the next steps.</p>
+
+        <p>It also helps to send a quick note to family and close friends from another device letting them know your phone was stolen. Anyone who gets a message from your number asking for money or a code should check with you some other way first.</p>
+
+        <h2>Before your next phone</h2>
+
+        <p>When you set up a replacement, a few minutes now saves a lot later. Turn on Stolen Device Protection on iPhone or Theft Protection on Android, which add extra checks before someone with your passcode can change important settings away from a familiar location. Use a longer passcode than six digits, and shield it when you type it in public. Move your two-factor codes to an authenticator app or passkeys where you can, so that your phone number is no longer the only thing standing between a thief and your accounts.</p>
+
+        <p>Losing your phone this way feels personal, and it is unsettling to know a stranger is holding something so private. But a stolen phone that you have locked, reported, and cut off from your accounts is a dead end for the person who took it. If something still doesn&rsquo;t add up, like logins you don&rsquo;t recognize or money moving after you thought everything was secured, reach out and we can help you sort through it.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+        <!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/phone-has-no-service-sim-swap-scam/"><span class="rp-cat">Account takeover</span><span class="rp-title">What to do if your phone suddenly has no service</span></a></li>
+            <li><a href="/blog/i-clicked-a-phishing-link-what-to-do/"><span class="rp-cat">Phishing</span><span class="rp-title">I clicked a phishing link: what to do next</span></a></li>
+            <li><a href="/blog/gave-out-google-voice-verification-code/"><span class="rp-cat">Account takeover</span><span class="rp-title">Did you read back a Google verification code?</span></a></li>
+            <li><a href="/blog/zelle-sent-money-to-scammer/"><span class="rp-cat">Scam alert</span><span class="rp-title">What to do if you sent money to a scammer on Zelle</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/">Home &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
