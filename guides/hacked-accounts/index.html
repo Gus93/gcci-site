@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hacked account help: get back in and lock it down | GCCI</title>
+  <meta name="description" content="Your email, phone, social media, bank, or Apple account was hacked. How to recover it, secure it, and stop the hacker from getting back in." />
+  <link rel="canonical" href="https://gcci.io/guides/hacked-accounts/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Hacked account help: get back in and lock it down" />
+  <meta property="og:description" content="Your email, phone, social media, bank, or Apple account was hacked. How to recover it, secure it, and stop the hacker from getting back in." />
+  <meta property="og:url" content="https://gcci.io/guides/hacked-accounts/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hacked account help: get back in and lock it down" />
+  <meta name="twitter:description" content="Your email, phone, social media, bank, or Apple account was hacked. How to recover it, secure it, and stop the hacker from getting back in." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+    .hub-list{display:grid;gap:12px;margin:18px 0 30px}
+    .hub-card{display:block;text-decoration:none;color:inherit;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.025);transition:border-color .15s,background .15s}
+    .hub-card:hover{border-color:rgba(214,161,74,.45);background:rgba(214,161,74,.05)}
+    .hub-card strong{display:block;color:var(--text);font-size:17px;line-height:1.35;margin-bottom:4px}
+    .hub-card span{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+    .crumbs{color:var(--quiet);font-size:14px;margin-bottom:24px}.crumbs a{color:var(--quiet);text-decoration:none}.crumbs a:hover{color:var(--accent)}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Hacked account help: get back in and lock it down","description":"Your email, phone, social media, bank, or Apple account was hacked. How to recover it, secure it, and stop the hacker from getting back in.","url":"https://gcci.io/guides/hacked-accounts/","isPartOf":{"@type":"WebSite","name":"GCCI","url":"https://gcci.io/"},"author":{"@type":"Person","name":"Lisa Lauer","url":"https://gcci.io/about"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://gcci.io/blog/friend-asked-me-to-vote-for-them-scam/","name":"The “vote for me” scam: what to do if you clicked"},{"@type":"ListItem","position":2,"url":"https://gcci.io/blog/verification-code-i-didnt-request-what-to-do/","name":"Got a verification code you didn't request? What to do"},{"@type":"ListItem","position":3,"url":"https://gcci.io/blog/phone-stolen-what-to-do-protect-accounts/","name":"What to do if your phone was stolen"},{"@type":"ListItem","position":4,"url":"https://gcci.io/blog/email-bombing-inbox-flooded-with-sign-up-emails/","name":"Email bombing: what to do if your inbox is suddenly flooded"},{"@type":"ListItem","position":5,"url":"https://gcci.io/blog/bank-account-hacked-what-to-do/","name":"What to do if your bank account was hacked"},{"@type":"ListItem","position":6,"url":"https://gcci.io/blog/google-business-profile-hijacked-what-to-do/","name":"What to do if your Google Business Profile was hijacked"},{"@type":"ListItem","position":7,"url":"https://gcci.io/blog/paid-hacker-to-recover-hacked-account-scam/","name":"Paid someone to recover a hacked account? What to do"},{"@type":"ListItem","position":8,"url":"https://gcci.io/blog/amazon-account-hacked-orders-placed/","name":"Amazon account hacked? What to do about strange orders"},{"@type":"ListItem","position":9,"url":"https://gcci.io/blog/fake-copyright-violation-message-instagram-facebook-scam/","name":"Fake copyright violation message on Instagram or Facebook"},{"@type":"ListItem","position":10,"url":"https://gcci.io/blog/apple-account-hacked-what-to-do/","name":"Apple Account hacked? What to do right now"},{"@type":"ListItem","position":11,"url":"https://gcci.io/blog/whatsapp-account-hacked-what-to-do/","name":"WhatsApp account hacked? What to do right now"},{"@type":"ListItem","position":12,"url":"https://gcci.io/blog/i-clicked-a-phishing-link-what-to-do/","name":"I clicked a phishing link: what to do next"},{"@type":"ListItem","position":13,"url":"https://gcci.io/blog/email-account-hacked-what-to-do/","name":"What to do if your email account was hacked"},{"@type":"ListItem","position":14,"url":"https://gcci.io/blog/social-media-account-hacked-what-to-do/","name":"What to do if your social media account was hacked"},{"@type":"ListItem","position":15,"url":"https://gcci.io/blog/fake-virus-popup-scam-what-to-do/","name":"The Fake Virus Pop-Up Scam: What to Do Next"},{"@type":"ListItem","position":16,"url":"https://gcci.io/blog/gave-out-google-voice-verification-code/","name":"Did you read back a Google verification code?"},{"@type":"ListItem","position":17,"url":"https://gcci.io/blog/phone-has-no-service-sim-swap-scam/","name":"What to do if your phone suddenly has no service"},{"@type":"ListItem","position":18,"url":"https://gcci.io/blog/fake-captcha-paste-command-scam/","name":"The fake CAPTCHA scam that hijacks your computer"},{"@type":"ListItem","position":19,"url":"https://gcci.io/blog/what-to-do-if-you-scanned-a-scam-qr-code/","name":"What to do if you scanned a scam QR code"},{"@type":"ListItem","position":20,"url":"https://gcci.io/blog/gave-scammer-remote-access-to-computer/","name":"What to do if you gave a scammer remote access to your computer"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gcci.io/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://gcci.io/guides/"},{"@type":"ListItem","position":3,"name":"Hacked accounts","item":"https://gcci.io/guides/hacked-accounts/"}]}]}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Hacked accounts</nav>
+        <div class="post-meta">Topic guide &middot; 20 guides</div>
+        <h1>Hacked accounts</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p>When an account is taken over, the order you do things in matters. Start with your email account, because it is usually the key to resetting everything else. Then your phone number, then banking, then social media.</p>
+        <p>For each account, use the platform's official recovery page (never a link from a message), change the password to one you have not used elsewhere, turn on two-step verification with an authenticator app where you can, and sign out all other sessions. Check for changes the hacker may have made to keep access, such as forwarding rules, recovery emails, or new devices.</p>
+        <p>If you clicked a link, entered a code, or let someone connect to your computer, the guides below walk through exactly what to check. Avoid anyone online offering to &ldquo;hack back&rdquo; your account for a fee. That is a scam of its own.</p>
+
+        <h2>All hacked accounts guides</h2>
+        <div class="hub-list">
+          <a class="hub-card" href="/blog/friend-asked-me-to-vote-for-them-scam/"><strong>The &ldquo;vote for me&rdquo; scam: what to do if you clicked</strong><span>A friend&#39;s account asked you to vote in a contest, then for a login or code. How the vote for me scam steals accounts and what to do now.</span></a>
+          <a class="hub-card" href="/blog/verification-code-i-didnt-request-what-to-do/"><strong>Got a verification code you didn&#39;t request? What to do</strong><span>A sign-in code you never asked for just arrived. Why it happens, why you should never share it, and how to lock down the account in minutes.</span></a>
+          <a class="hub-card" href="/blog/phone-stolen-what-to-do-protect-accounts/"><strong>What to do if your phone was stolen</strong><span>Your phone was stolen and your email, bank and photos live on it. What to do in the first hour to lock down your accounts, and the scam texts that follow.</span></a>
+          <a class="hub-card" href="/blog/email-bombing-inbox-flooded-with-sign-up-emails/"><strong>Email bombing: what to do if your inbox is suddenly flooded</strong><span>Hundreds of sign-up emails at once can be a smokescreen for fraud. What email bombing is, what to check first, and how to get your inbox back.</span></a>
+          <a class="hub-card" href="/blog/bank-account-hacked-what-to-do/"><strong>What to do if your bank account was hacked</strong><span>Money moved, a payee appeared, or you&#39;re locked out of online banking. What to do in the first hours after your bank account is hacked.</span></a>
+          <a class="hub-card" href="/blog/google-business-profile-hijacked-what-to-do/"><strong>What to do if your Google Business Profile was hijacked</strong><span>Someone took over your Google Business Profile or changed its phone number. How to lock it down, reclaim ownership, and protect your customers.</span></a>
+          <a class="hub-card" href="/blog/paid-hacker-to-recover-hacked-account-scam/"><strong>Paid someone to recover a hacked account? What to do</strong><span>You lost an account, found a &ldquo;recovery expert&rdquo; online, paid, and got nothing back. How the account recovery scam works and what to do next.</span></a>
+          <a class="hub-card" href="/blog/amazon-account-hacked-orders-placed/"><strong>Amazon account hacked? What to do about strange orders</strong><span>Orders you didn't place, a changed address, or a password that stopped working? How to lock down a hacked Amazon account and get refunds.</span></a>
+          <a class="hub-card" href="/blog/fake-copyright-violation-message-instagram-facebook-scam/"><strong>Fake copyright violation message on Instagram or Facebook</strong><span>Got a copyright violation notice that threatens to disable your Instagram or Facebook account? Here's how to spot the scam and what to do next.</span></a>
+          <a class="hub-card" href="/blog/apple-account-hacked-what-to-do/"><strong>Apple Account hacked? What to do right now</strong><span>Locked out or seeing sign-ins you don't recognize? Here's how to secure a hacked Apple Account, recover access, and check for fallout.</span></a>
+          <a class="hub-card" href="/blog/whatsapp-account-hacked-what-to-do/"><strong>WhatsApp account hacked? What to do right now</strong><span>Someone took over your WhatsApp or messaging account and is texting your contacts. How to get it back, lock it down, and warn friends.</span></a>
+          <a class="hub-card" href="/blog/i-clicked-a-phishing-link-what-to-do/"><strong>I clicked a phishing link: what to do next</strong><span>Clicked a suspicious link in a text or email? Here is what to do in the first hour, what to change, and when to worry, without panic.</span></a>
+          <a class="hub-card" href="/blog/email-account-hacked-what-to-do/"><strong>What to do if your email account was hacked</strong><span>Your email is the master key to your other accounts. How to recover a hacked email account, lock it down, and check what the intruder touched.</span></a>
+          <a class="hub-card" href="/blog/social-media-account-hacked-what-to-do/"><strong>What to do if your social media account was hacked</strong><span>Locked out of Facebook or Instagram after a hack? How to recover your account, warn your contacts, and lock it down before more damage is done.</span></a>
+          <a class="hub-card" href="/blog/fake-virus-popup-scam-what-to-do/"><strong>The Fake Virus Pop-Up Scam: What to Do Next</strong><span>A pop-up says your computer is infected and to call a number now. It's not a virus, it's a scam. What to do if you called, paid, or gave remote access.</span></a>
+          <a class="hub-card" href="/blog/gave-out-google-voice-verification-code/"><strong>Did you read back a Google verification code?</strong><span>A buyer asked you to read back a 6-digit Google code to prove you're real. That's the Google Voice verification code scam. How to reclaim your number and report it.</span></a>
+          <a class="hub-card" href="/blog/phone-has-no-service-sim-swap-scam/"><strong>What to do if your phone suddenly has no service</strong><span>Your phone dropped to No Service and password reset emails started arriving. That can be a SIM swap. What to do in the first hour, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/fake-captcha-paste-command-scam/"><strong>The fake CAPTCHA scam that hijacks your computer</strong><span>A pop-up CAPTCHA tells you to press Windows+R and paste a command to prove you're human. It's malware. Here's how to spot it and what to do if you ran it.</span></a>
+          <a class="hub-card" href="/blog/what-to-do-if-you-scanned-a-scam-qr-code/"><strong>What to do if you scanned a scam QR code</strong><span>You scanned a QR code on a parking meter, menu, or email and entered your details. Here's what to do now: lock your card, reset logins, report the quishing scam, and check what was exposed.</span></a>
+          <a class="hub-card" href="/blog/gave-scammer-remote-access-to-computer/"><strong>What to do if you gave a scammer remote access to your computer</strong><span>You let someone remote into your computer and now you're not sure what they took. Here's what to do in the first hour, how to lock things down, and the follow-up scam call to expect.</span></a>
+        </div>
+
+        <h2>Need more than a guide?</h2>
+        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
+
+        <p style="color:var(--quiet);font-size:15px">Other topics: <a href="/guides/sextortion-and-image-abuse/">Sextortion & image abuse</a> &middot; <a href="/guides/crypto-scams/">Crypto scams</a> &middot; <a href="/guides/online-harassment-and-stalking/">Harassment & stalking</a> &middot; <a href="/guides/identity-theft/">Identity theft</a> &middot; <a href="/guides/impersonation-and-catfishing/">Impersonation & catfishing</a> &middot; <a href="/guides/imposter-calls-and-texts/">Imposter calls & texts</a> &middot; <a href="/guides/money-and-shopping-scams/">Payment & shopping scams</a></p>
+        <div class="post-footer-nav">
+          <a href="/guides/">&larr; All topics</a>
+          <a href="/blog/">All guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>

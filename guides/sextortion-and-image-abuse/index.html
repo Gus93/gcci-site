@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sextortion and intimate image abuse help | GCCI</title>
+  <meta name="description" content="Someone is threatening to share private photos, or already has. Calm, practical guides on stopping the spread, reporting, and protecting yourself." />
+  <link rel="canonical" href="https://gcci.io/guides/sextortion-and-image-abuse/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Sextortion and intimate image abuse help" />
+  <meta property="og:description" content="Someone is threatening to share private photos, or already has. Calm, practical guides on stopping the spread, reporting, and protecting yourself." />
+  <meta property="og:url" content="https://gcci.io/guides/sextortion-and-image-abuse/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sextortion and intimate image abuse help" />
+  <meta name="twitter:description" content="Someone is threatening to share private photos, or already has. Calm, practical guides on stopping the spread, reporting, and protecting yourself." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+    .hub-list{display:grid;gap:12px;margin:18px 0 30px}
+    .hub-card{display:block;text-decoration:none;color:inherit;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.025);transition:border-color .15s,background .15s}
+    .hub-card:hover{border-color:rgba(214,161,74,.45);background:rgba(214,161,74,.05)}
+    .hub-card strong{display:block;color:var(--text);font-size:17px;line-height:1.35;margin-bottom:4px}
+    .hub-card span{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+    .crumbs{color:var(--quiet);font-size:14px;margin-bottom:24px}.crumbs a{color:var(--quiet);text-decoration:none}.crumbs a:hover{color:var(--accent)}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Sextortion and intimate image abuse help","description":"Someone is threatening to share private photos, or already has. Calm, practical guides on stopping the spread, reporting, and protecting yourself.","url":"https://gcci.io/guides/sextortion-and-image-abuse/","isPartOf":{"@type":"WebSite","name":"GCCI","url":"https://gcci.io/"},"author":{"@type":"Person","name":"Lisa Lauer","url":"https://gcci.io/about"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://gcci.io/blog/ex-posted-intimate-photos-of-me-online/","name":"My ex posted intimate photos of me: what to do"},{"@type":"ListItem","position":2,"url":"https://gcci.io/blog/someone-made-fake-nude-images-of-me-with-ai/","name":"Someone made fake nude images of you with AI"},{"@type":"ListItem","position":3,"url":"https://gcci.io/blog/hacked-your-webcam-email-scam/","name":"Is the “I hacked your webcam” email real — and can you trace who sent it?"},{"@type":"ListItem","position":4,"url":"https://gcci.io/blog/financial-sextortion-of-teens/","name":"Financial sextortion of teens: how to find out who's behind it"},{"@type":"ListItem","position":5,"url":"https://gcci.io/blog/scammer-threatening-to-share-private-photos/","name":"Scammer threatening to share your photos? How to find out who they are"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gcci.io/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://gcci.io/guides/"},{"@type":"ListItem","position":3,"name":"Sextortion & image abuse","item":"https://gcci.io/guides/sextortion-and-image-abuse/"}]}]}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Sextortion & image abuse</nav>
+        <div class="post-meta">Topic guide &middot; 5 guides</div>
+        <h1>Sextortion & intimate image abuse</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p>If someone is threatening to share intimate images of you, or has already posted them, the most important thing to know is that this is not your fault and it is a crime in most places. Threats like these are usually made by people running the same script on many victims at once, and paying rarely makes them stop.</p>
+        <p>The first steps are the same in almost every case: stop replying, do not pay, and save the evidence (screenshots of the profile, the messages, usernames, and any payment details they asked for) before you block. Then work on stopping the spread. <a href="https://stopncii.org/" target="_blank" rel="noopener">StopNCII.org</a> helps adults keep images off participating platforms by creating a digital fingerprint on your own device, so the photo is never uploaded. If you were under 18 when the image was taken, <a href="https://takeitdown.ncmec.org/" target="_blank" rel="noopener">Take It Down</a> from NCMEC does the same.</p>
+        <p>Report the account to the platform, and report the threat to the FBI at <a href="https://www.ic3.gov/" target="_blank" rel="noopener">IC3.gov</a>. The guides below walk through specific situations, from scam-style sextortion to an ex who posted photos and AI-generated fakes.</p>
+
+        <h2>All sextortion & image abuse guides</h2>
+        <div class="hub-list">
+          <a class="hub-card" href="/blog/ex-posted-intimate-photos-of-me-online/"><strong>My ex posted intimate photos of me: what to do</strong><span>An ex shared intimate photos of you without consent. How to capture proof, get them taken down within 48 hours under federal law, and protect yourself.</span></a>
+          <a class="hub-card" href="/blog/someone-made-fake-nude-images-of-me-with-ai/"><strong>Someone made fake nude images of you with AI</strong><span>An app was used to make fake nude images of you. How to get AI deepfake images taken down within 48 hours, and where to report it.</span></a>
+          <a class="hub-card" href="/blog/hacked-your-webcam-email-scam/"><strong>Is the &ldquo;I hacked your webcam&rdquo; email real &mdash; and can you trace who sent it?</strong><span>That webcam-blackmail email demanding bitcoin is almost always a mass-sent bluff built from an old breached password. How to tell if you're actually being targeted &mdash; and how OSINT can find out who's behind it if you are.</span></a>
+          <a class="hub-card" href="/blog/financial-sextortion-of-teens/"><strong>Financial sextortion of teens: how to find out who's behind it</strong><span>Someone tricked your teen into sending an intimate photo and now demands money. What to do first, how to get it taken down &mdash; and, from a working OSINT investigator, an honest read on when the person behind the account can actually be identified.</span></a>
+          <a class="hub-card" href="/blog/scammer-threatening-to-share-private-photos/"><strong>Scammer threatening to share your photos? How to find out who they are</strong><span>A scammer says they'll send your private photos to everyone unless you pay. Don't pay. What actually works &mdash; preserving evidence, StopNCII, reporting &mdash; and how to identify who's really behind the threat.</span></a>
+        </div>
+
+        <h2>Need more than a guide?</h2>
+        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
+
+        <p style="color:var(--quiet);font-size:15px">Other topics: <a href="/guides/crypto-scams/">Crypto scams</a> &middot; <a href="/guides/online-harassment-and-stalking/">Harassment & stalking</a> &middot; <a href="/guides/identity-theft/">Identity theft</a> &middot; <a href="/guides/hacked-accounts/">Hacked accounts</a> &middot; <a href="/guides/impersonation-and-catfishing/">Impersonation & catfishing</a> &middot; <a href="/guides/imposter-calls-and-texts/">Imposter calls & texts</a> &middot; <a href="/guides/money-and-shopping-scams/">Payment & shopping scams</a></p>
+        <div class="post-footer-nav">
+          <a href="/guides/">&larr; All topics</a>
+          <a href="/blog/">All guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>

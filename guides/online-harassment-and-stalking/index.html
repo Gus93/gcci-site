@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online harassment and stalking help | GCCI</title>
+  <meta name="description" content="Harassment, doxxing, threats, tracking, or someone who won&#x27;t stop making new accounts. Practical steps, evidence, police reports, and protective orders." />
+  <link rel="canonical" href="https://gcci.io/guides/online-harassment-and-stalking/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Online harassment and stalking help" />
+  <meta property="og:description" content="Harassment, doxxing, threats, tracking, or someone who won&#x27;t stop making new accounts. Practical steps, evidence, police reports, and protective orders." />
+  <meta property="og:url" content="https://gcci.io/guides/online-harassment-and-stalking/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Online harassment and stalking help" />
+  <meta name="twitter:description" content="Harassment, doxxing, threats, tracking, or someone who won&#x27;t stop making new accounts. Practical steps, evidence, police reports, and protective orders." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+    .hub-list{display:grid;gap:12px;margin:18px 0 30px}
+    .hub-card{display:block;text-decoration:none;color:inherit;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.025);transition:border-color .15s,background .15s}
+    .hub-card:hover{border-color:rgba(214,161,74,.45);background:rgba(214,161,74,.05)}
+    .hub-card strong{display:block;color:var(--text);font-size:17px;line-height:1.35;margin-bottom:4px}
+    .hub-card span{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+    .crumbs{color:var(--quiet);font-size:14px;margin-bottom:24px}.crumbs a{color:var(--quiet);text-decoration:none}.crumbs a:hover{color:var(--accent)}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Online harassment and stalking help","description":"Harassment, doxxing, threats, tracking, or someone who won't stop making new accounts. Practical steps, evidence, police reports, and protective orders.","url":"https://gcci.io/guides/online-harassment-and-stalking/","isPartOf":{"@type":"WebSite","name":"GCCI","url":"https://gcci.io/"},"author":{"@type":"Person","name":"Lisa Lauer","url":"https://gcci.io/about"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://gcci.io/blog/someone-mass-reporting-my-account-what-to-do/","name":"Someone mass reporting your account? What to do"},{"@type":"ListItem","position":2,"url":"https://gcci.io/blog/harassing-texts-from-different-numbers-what-to-do/","name":"Harassing texts from different numbers? What to do"},{"@type":"ListItem","position":3,"url":"https://gcci.io/blog/someone-posted-my-phone-number-in-fake-ads/","name":"Someone posted my phone number online in fake ads"},{"@type":"ListItem","position":4,"url":"https://gcci.io/blog/someone-posted-a-video-of-me-without-permission/","name":"Someone posted a video of you without permission"},{"@type":"ListItem","position":5,"url":"https://gcci.io/blog/harassment-through-venmo-cash-app-payments/","name":"Harassed through payment apps like Venmo? What to do"},{"@type":"ListItem","position":6,"url":"https://gcci.io/blog/ex-tracking-my-car-what-to-do/","name":"Is your ex tracking your car? What to check and do"},{"@type":"ListItem","position":7,"url":"https://gcci.io/blog/someone-sending-unwanted-deliveries-to-my-house/","name":"What to do when someone keeps sending unwanted deliveries to your house"},{"@type":"ListItem","position":8,"url":"https://gcci.io/blog/someone-threatening-me-online-what-to-do/","name":"Someone threatening you online? What to do"},{"@type":"ListItem","position":9,"url":"https://gcci.io/blog/someone-controlling-my-smart-home-devices-what-to-do/","name":"Someone is controlling your smart home devices: what to do"},{"@type":"ListItem","position":10,"url":"https://gcci.io/blog/harasser-contacting-my-employer-what-to-do/","name":"Harasser contacting your employer? What to do"},{"@type":"ListItem","position":11,"url":"https://gcci.io/blog/found-hidden-camera-in-airbnb-or-rental/","name":"Found a hidden camera in a rental? What to do"},{"@type":"ListItem","position":12,"url":"https://gcci.io/blog/restraining-order-for-online-harassment/","name":"Restraining order for online harassment: how it works"},{"@type":"ListItem","position":13,"url":"https://gcci.io/blog/child-being-cyberbullied-what-parents-can-do/","name":"Your child is being cyberbullied: what parents can do"},{"@type":"ListItem","position":14,"url":"https://gcci.io/blog/remove-personal-info-from-google-search-results/","name":"Remove personal info from Google search results"},{"@type":"ListItem","position":15,"url":"https://gcci.io/blog/partner-monitoring-my-location-or-accounts-what-to-do/","name":"Is your partner monitoring your phone or accounts?"},{"@type":"ListItem","position":16,"url":"https://gcci.io/blog/how-to-file-a-police-report-for-online-harassment/","name":"How to file a police report for online harassment"},{"@type":"ListItem","position":17,"url":"https://gcci.io/blog/what-to-do-if-youve-been-swatted/","name":"What to do if you've been swatted"},{"@type":"ListItem","position":18,"url":"https://gcci.io/blog/is-someone-tracking-me-with-an-airtag/","name":"Is someone tracking you with a hidden AirTag?"},{"@type":"ListItem","position":19,"url":"https://gcci.io/blog/someone-keeps-making-new-accounts-to-harass-me/","name":"They keep making new accounts to harass you"},{"@type":"ListItem","position":20,"url":"https://gcci.io/blog/someone-posting-lies-about-me-online/","name":"Someone is posting lies about you online: what to do"},{"@type":"ListItem","position":21,"url":"https://gcci.io/blog/remove-personal-info-from-people-search-sites/","name":"How to remove your info from people-search sites"},{"@type":"ListItem","position":22,"url":"https://gcci.io/blog/is-there-stalkerware-on-my-phone/","name":"How to tell if there is stalkerware on your phone"},{"@type":"ListItem","position":23,"url":"https://gcci.io/blog/what-to-do-if-someone-doxxed-you/","name":"What to do if someone doxxed you"},{"@type":"ListItem","position":24,"url":"https://gcci.io/blog/preserve-evidence/","name":"How to Preserve Evidence in the First 24 Hours"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gcci.io/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://gcci.io/guides/"},{"@type":"ListItem","position":3,"name":"Harassment & stalking","item":"https://gcci.io/guides/online-harassment-and-stalking/"}]}]}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Harassment & stalking</nav>
+        <div class="post-meta">Topic guide &middot; 24 guides</div>
+        <h1>Online harassment & stalking</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p>Online harassment can feel endless, especially when the person keeps coming back under new accounts or starts involving your family, your employer, or your home address. You do not have to just absorb it, and you are not overreacting by taking it seriously.</p>
+        <p>Three things make the biggest difference. Keep a clean record: screenshots with dates, profile links, and a simple timeline. Reduce what they can reach: lock down privacy settings, remove your details from people-search sites, and check your phone and car for tracking. And use the formal routes: platform reports, a police report, and in many states a protective order that covers online contact.</p>
+        <p>If you are ever in immediate danger, call 911. The guides below cover specific situations, from doxxing and threats to stalkerware, AirTags, and harassment that spills into your workplace.</p>
+
+        <h2>All harassment & stalking guides</h2>
+        <div class="hub-list">
+          <a class="hub-card" href="/blog/someone-mass-reporting-my-account-what-to-do/"><strong>Someone mass reporting your account? What to do</strong><span>Your posts are vanishing or your account was suspended after a wave of false reports. How to document it, appeal, and protect your account.</span></a>
+          <a class="hub-card" href="/blog/harassing-texts-from-different-numbers-what-to-do/"><strong>Harassing texts from different numbers? What to do</strong><span>Harassing texts keep coming from new numbers you don&#39;t recognize. How to document them, slow them down, and work out who is behind them.</span></a>
+          <a class="hub-card" href="/blog/someone-posted-my-phone-number-in-fake-ads/"><strong>Someone posted my phone number online in fake ads</strong><span>Strangers keep calling about ads you never posted. What to do when someone posts your phone number online in fake ads: evidence, takedowns, reporting.</span></a>
+          <a class="hub-card" href="/blog/someone-posted-a-video-of-me-without-permission/"><strong>Someone posted a video of you without permission</strong><span>A stranger filmed you, or someone you know posted a clip of you online. How to save evidence, use privacy reports, and get the video taken down.</span></a>
+          <a class="hub-card" href="/blog/harassment-through-venmo-cash-app-payments/"><strong>Harassed through payment apps like Venmo? What to do</strong><span>Someone keeps sending tiny Venmo, Cash App, or Zelle payments with cruel notes. How to stop harassment through payment apps and document it.</span></a>
+          <a class="hub-card" href="/blog/ex-tracking-my-car-what-to-do/"><strong>Is your ex tracking your car? What to check and do</strong><span>Think your ex is tracking your car? How to check the car app and look for hidden GPS trackers, cut off access safely, and document it for police.</span></a>
+          <a class="hub-card" href="/blog/someone-sending-unwanted-deliveries-to-my-house/"><strong>What to do when someone keeps sending unwanted deliveries to your house</strong><span>Pizzas you didn&rsquo;t order, cash-on-delivery packages, strangers at your door. If someone keeps sending unwanted deliveries to harass you, here&rsquo;s what to do.</span></a>
+          <a class="hub-card" href="/blog/someone-threatening-me-online-what-to-do/"><strong>Someone threatening you online? What to do</strong><span>Someone threatening you online? How to judge the risk, save the threats, report them to police and the platform, and stay safe while you do.</span></a>
+          <a class="hub-card" href="/blog/someone-controlling-my-smart-home-devices-what-to-do/"><strong>Someone is controlling your smart home devices: what to do</strong><span>Lights flickering, a thermostat changing, a camera you didn't set up. How to check smart home devices for misuse and regain control safely.</span></a>
+          <a class="hub-card" href="/blog/harasser-contacting-my-employer-what-to-do/"><strong>Harasser contacting your employer? What to do</strong><span>Someone is emailing your boss or HR to hurt your reputation. How to get ahead of it, document it, and protect your job.</span></a>
+          <a class="hub-card" href="/blog/found-hidden-camera-in-airbnb-or-rental/"><strong>Found a hidden camera in a rental? What to do</strong><span>You found a camera in an Airbnb or hotel room. How to document it, report it, and protect yourself if footage of you may exist.</span></a>
+          <a class="hub-card" href="/blog/restraining-order-for-online-harassment/"><strong>Restraining order for online harassment: how it works</strong><span>Can you get a restraining order for online harassment? How protective orders work, what evidence helps, and what to do if the harassment continues.</span></a>
+          <a class="hub-card" href="/blog/child-being-cyberbullied-what-parents-can-do/"><strong>Your child is being cyberbullied: what parents can do</strong><span>Your child is being cyberbullied? Here is how to listen, save evidence, use reporting tools, involve the school, and know when to call police.</span></a>
+          <a class="hub-card" href="/blog/remove-personal-info-from-google-search-results/"><strong>Remove personal info from Google search results</strong><span>Your address, phone number or private photos show up when someone searches your name. How to ask Google to remove them, and what that can and cannot do.</span></a>
+          <a class="hub-card" href="/blog/partner-monitoring-my-location-or-accounts-what-to-do/"><strong>Is your partner monitoring your phone or accounts?</strong><span>Shared logins, location sharing, and family plans can quietly become monitoring. How to spot it, check your own accounts, and take back control safely.</span></a>
+          <a class="hub-card" href="/blog/how-to-file-a-police-report-for-online-harassment/"><strong>How to file a police report for online harassment</strong><span>Police not taking your online harassment seriously? How to organize evidence, what to say, and where to escalate if they decline.</span></a>
+          <a class="hub-card" href="/blog/what-to-do-if-youve-been-swatted/"><strong>What to do if you've been swatted</strong><span>Police showed up over a threat you never made, or someone warned they would send them. How to stay safe, report it, and lower the odds it happens again.</span></a>
+          <a class="hub-card" href="/blog/is-someone-tracking-me-with-an-airtag/"><strong>Is someone tracking you with a hidden AirTag?</strong><span>A tracking alert appeared, or you found a tag in your bag. How to locate a hidden AirTag safely, what it can tell you, and why to plan before disabling it.</span></a>
+          <a class="hub-card" href="/blog/someone-keeps-making-new-accounts-to-harass-me/"><strong>They keep making new accounts to harass you</strong><span>You block them and a new account appears the same day. How to document ban evasion, report it so it sticks, and what it takes to find who is behind it.</span></a>
+          <a class="hub-card" href="/blog/someone-posting-lies-about-me-online/"><strong>Someone is posting lies about you online: what to do</strong><span>An anonymous account is spreading false claims about you. How to document it, get it removed, and what it takes to find out who is behind it.</span></a>
+          <a class="hub-card" href="/blog/remove-personal-info-from-people-search-sites/"><strong>How to remove your info from people-search sites</strong><span>Your address and phone number are on dozens of people-search sites. How to get them removed, where to start, and what the new California DROP tool does.</span></a>
+          <a class="hub-card" href="/blog/is-there-stalkerware-on-my-phone/"><strong>How to tell if there is stalkerware on your phone</strong><span>Someone seems to know where you are and what you say. How to tell if stalkerware is on your phone, and why safety planning comes before removing it.</span></a>
+          <a class="hub-card" href="/blog/what-to-do-if-someone-doxxed-you/"><strong>What to do if someone doxxed you</strong><span>Someone posted your home address, phone number, or private details online. How to get doxxing content taken down, lock down your accounts, and report it.</span></a>
+          <a class="hub-card" href="/blog/preserve-evidence/"><strong>How to Preserve Evidence in the First 24 Hours</strong><span>A short, practical guide for cybercrime victims: what to capture, how to capture it, and what not to do in the critical first day after realizing you've been targeted.</span></a>
+        </div>
+
+        <h2>Need more than a guide?</h2>
+        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
+
+        <p style="color:var(--quiet);font-size:15px">Other topics: <a href="/guides/sextortion-and-image-abuse/">Sextortion & image abuse</a> &middot; <a href="/guides/crypto-scams/">Crypto scams</a> &middot; <a href="/guides/identity-theft/">Identity theft</a> &middot; <a href="/guides/hacked-accounts/">Hacked accounts</a> &middot; <a href="/guides/impersonation-and-catfishing/">Impersonation & catfishing</a> &middot; <a href="/guides/imposter-calls-and-texts/">Imposter calls & texts</a> &middot; <a href="/guides/money-and-shopping-scams/">Payment & shopping scams</a></p>
+        <div class="post-footer-nav">
+          <a href="/guides/">&larr; All topics</a>
+          <a href="/blog/">All guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>

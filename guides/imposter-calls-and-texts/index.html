@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Is this call or text a scam? Imposter scam guides | GCCI</title>
+  <meta name="description" content="Calls and texts pretending to be the IRS, police, your bank, Amazon, or family. How to tell if it is real, and what to do if you already responded." />
+  <link rel="canonical" href="https://gcci.io/guides/imposter-calls-and-texts/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Is this call or text a scam? Imposter scam guides" />
+  <meta property="og:description" content="Calls and texts pretending to be the IRS, police, your bank, Amazon, or family. How to tell if it is real, and what to do if you already responded." />
+  <meta property="og:url" content="https://gcci.io/guides/imposter-calls-and-texts/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Is this call or text a scam? Imposter scam guides" />
+  <meta name="twitter:description" content="Calls and texts pretending to be the IRS, police, your bank, Amazon, or family. How to tell if it is real, and what to do if you already responded." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+    .hub-list{display:grid;gap:12px;margin:18px 0 30px}
+    .hub-card{display:block;text-decoration:none;color:inherit;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.025);transition:border-color .15s,background .15s}
+    .hub-card:hover{border-color:rgba(214,161,74,.45);background:rgba(214,161,74,.05)}
+    .hub-card strong{display:block;color:var(--text);font-size:17px;line-height:1.35;margin-bottom:4px}
+    .hub-card span{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+    .crumbs{color:var(--quiet);font-size:14px;margin-bottom:24px}.crumbs a{color:var(--quiet);text-decoration:none}.crumbs a:hover{color:var(--accent)}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Is this call or text a scam? Imposter scam guides","description":"Calls and texts pretending to be the IRS, police, your bank, Amazon, or family. How to tell if it is real, and what to do if you already responded.","url":"https://gcci.io/guides/imposter-calls-and-texts/","isPartOf":{"@type":"WebSite","name":"GCCI","url":"https://gcci.io/"},"author":{"@type":"Person","name":"Lisa Lauer","url":"https://gcci.io/about"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://gcci.io/blog/is-that-ftc-refund-call-a-scam/","name":"Is that FTC refund call a scam? How to tell"},{"@type":"ListItem","position":2,"url":"https://gcci.io/blog/fake-paypal-invoice-or-receipt-email-scam/","name":"Fake PayPal invoice or receipt email: what to do"},{"@type":"ListItem","position":3,"url":"https://gcci.io/blog/fake-fbi-or-police-agent-call-scam/","name":"Fake FBI or police agent call: what to do"},{"@type":"ListItem","position":4,"url":"https://gcci.io/blog/medicare-open-enrollment-scam-call-what-to-do/","name":"Medicare open enrollment scam calls: what to do"},{"@type":"ListItem","position":5,"url":"https://gcci.io/blog/fake-debt-collector-call-or-letter-scam/","name":"Is this debt collector call or letter a scam?"},{"@type":"ListItem","position":6,"url":"https://gcci.io/blog/fake-amazon-fraud-alert-call-scam/","name":"Fake Amazon Fraud Alert Call: What to Do If It Was a Scam"},{"@type":"ListItem","position":7,"url":"https://gcci.io/blog/you-won-a-prize-lottery-scam/","name":"Is that “you won a prize” message a scam?"},{"@type":"ListItem","position":8,"url":"https://gcci.io/blog/family-member-lost-phone-text-scam/","name":"Is that 'I lost my phone' text really your kid?"},{"@type":"ListItem","position":9,"url":"https://gcci.io/blog/is-this-irs-back-taxes-call-a-scam/","name":"Is this IRS back taxes call a scam?"},{"@type":"ListItem","position":10,"url":"https://gcci.io/blog/car-warranty-robocall-scam/","name":"The Car Warranty Robocall: How It Works, What to Do"},{"@type":"ListItem","position":11,"url":"https://gcci.io/blog/package-you-didnt-order-brushing-scam/","name":"Is this package you didn't order a brushing scam?"},{"@type":"ListItem","position":12,"url":"https://gcci.io/blog/is-this-social-security-suspension-call-a-scam/","name":"Is this Social Security suspension call a scam?"},{"@type":"ListItem","position":13,"url":"https://gcci.io/blog/utility-shut-off-scam-call/","name":"Is this utility shut-off call a scam?"},{"@type":"ListItem","position":14,"url":"https://gcci.io/blog/fake-package-delivery-text-scam/","name":"Is this missed package delivery text a scam?"},{"@type":"ListItem","position":15,"url":"https://gcci.io/blog/fake-bank-fraud-alert-text-scam/","name":"Is this bank fraud alert text a scam?"},{"@type":"ListItem","position":16,"url":"https://gcci.io/blog/phantom-hacker-scam-what-to-do/","name":"Phantom hacker scam: what to do — and how to find out who's behind it"},{"@type":"ListItem","position":17,"url":"https://gcci.io/blog/is-this-jury-duty-warrant-call-a-scam/","name":"Is this jury duty warrant call a scam?"},{"@type":"ListItem","position":18,"url":"https://gcci.io/blog/is-this-wrong-number-text-a-scam/","name":"Is this “wrong number” text the start of a scam?"},{"@type":"ListItem","position":19,"url":"https://gcci.io/blog/is-grandchild-in-jail-call-a-scam/","name":"Is the \"your grandchild is in jail\" phone call a scam?"},{"@type":"ListItem","position":20,"url":"https://gcci.io/blog/ai-voice-cloning-scam-sent-money/","name":"What to do if you sent money to an AI voice cloning scam"},{"@type":"ListItem","position":21,"url":"https://gcci.io/blog/is-this-youre-invited-text-a-scam/","name":"Is this ‘You’re invited’ party invitation text a scam?"},{"@type":"ListItem","position":22,"url":"https://gcci.io/blog/geek-squad-renewal-email-scam/","name":"Is this Geek Squad renewal email a scam?"},{"@type":"ListItem","position":23,"url":"https://gcci.io/blog/fake-toll-dmv-text-scam/","name":"How to spot the fake ‘unpaid toll’ or DMV text scam"},{"@type":"ListItem","position":24,"url":"https://gcci.io/blog/fake-job-offer-text-scam/","name":"The Fake Job Offer That Starts With a Text"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gcci.io/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://gcci.io/guides/"},{"@type":"ListItem","position":3,"name":"Imposter calls & texts","item":"https://gcci.io/guides/imposter-calls-and-texts/"}]}]}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Imposter calls & texts</nav>
+        <div class="post-meta">Topic guide &middot; 24 guides</div>
+        <h1>Imposter calls & texts</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Lisa</a> &middot; Founder &amp; Lead Investigator</p>
+        <p>Imposter scams work by borrowing someone else&rsquo;s authority or urgency: a government agency, your bank&rsquo;s fraud department, a delivery company, or a family member in trouble. The details change constantly, but the tells stay the same: pressure to act right now, a request to keep it secret, and a payment method that is hard to reverse, like gift cards, crypto, wire transfers, or payment apps.</p>
+        <p>The safest habit is simple: hang up or stop replying, then contact the organization yourself using a number or website you already know is real. Real agencies and banks will not be bothered that you checked.</p>
+        <p>If you already paid or shared information, act quickly. Call your bank or the payment app, change any passwords you gave out, and report it at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">ReportFraud.ftc.gov</a>. The guides below cover the most common calls, texts, and emails one by one.</p>
+
+        <h2>All imposter calls & texts guides</h2>
+        <div class="hub-list">
+          <a class="hub-card" href="/blog/is-that-ftc-refund-call-a-scam/"><strong>Is that FTC refund call a scam? How to tell</strong><span>Someone says the FTC owes you a refund from a past scam. How real FTC refunds work, the signs of a refund scam, and what to do if you paid.</span></a>
+          <a class="hub-card" href="/blog/fake-paypal-invoice-or-receipt-email-scam/"><strong>Fake PayPal invoice or receipt email: what to do</strong><span>Got a PayPal invoice or receipt for something you never bought, with a number to call? How the scam works and what to do if you called or paid.</span></a>
+          <a class="hub-card" href="/blog/fake-fbi-or-police-agent-call-scam/"><strong>Fake FBI or police agent call: what to do</strong><span>Got a call from a 'federal agent' or 'officer' demanding money or secrecy? How law enforcement impostor scams work and what to do next.</span></a>
+          <a class="hub-card" href="/blog/medicare-open-enrollment-scam-call-what-to-do/"><strong>Medicare open enrollment scam calls: what to do</strong><span>Got a call about a new Medicare card or free benefits? How to spot open enrollment scams, protect your number, and what to do if you shared it.</span></a>
+          <a class="hub-card" href="/blog/fake-debt-collector-call-or-letter-scam/"><strong>Is this debt collector call or letter a scam?</strong><span>A caller or letter claims you owe a debt you don&rsquo;t recognize. How to tell a fake debt collector scam from a real collector, and what to do next.</span></a>
+          <a class="hub-card" href="/blog/fake-amazon-fraud-alert-call-scam/"><strong>Fake Amazon Fraud Alert Call: What to Do If It Was a Scam</strong><span>A call about a suspicious Amazon charge turned into a &ldquo;fraud department&rdquo; transfer. How the scam works and what to do if you shared info or sent money.</span></a>
+          <a class="hub-card" href="/blog/you-won-a-prize-lottery-scam/"><strong>Is that &ldquo;you won a prize&rdquo; message a scam?</strong><span>A call, text, or email says you won a lottery or prize but must pay a fee first. Why that fee is the scam, and what to do if you already paid.</span></a>
+          <a class="hub-card" href="/blog/family-member-lost-phone-text-scam/"><strong>Is that 'I lost my phone' text really your kid?</strong><span>A text claims to be your child with a new number, urgently needing money. How the family emergency text scam works and what to do if you already paid.</span></a>
+          <a class="hub-card" href="/blog/is-this-irs-back-taxes-call-a-scam/"><strong>Is this IRS back taxes call a scam?</strong><span>A caller says you owe back taxes and an officer is coming unless you pay now. Why it's always a scam, what to do on the call, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/car-warranty-robocall-scam/"><strong>The Car Warranty Robocall: How It Works, What to Do</strong><span>Your car's warranty is &quot;about to expire,&quot; says the robocall. How the scam works, what to do if you already paid, and how to actually stop the calls.</span></a>
+          <a class="hub-card" href="/blog/package-you-didnt-order-brushing-scam/"><strong>Is this package you didn't order a brushing scam?</strong><span>A package you never ordered arrived, maybe with a QR code inside. What a brushing scam means, why you got it, what to do now, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/is-this-social-security-suspension-call-a-scam/"><strong>Is this Social Security suspension call a scam?</strong><span>A caller says your Social Security number is suspended and you could be arrested. Why it's a scam, what to do on the call, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/utility-shut-off-scam-call/"><strong>Is this utility shut-off call a scam?</strong><span>A caller says your power will be cut in 30 minutes unless you pay now. How the utility shut-off scam works, what to do on the call, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/fake-package-delivery-text-scam/"><strong>Is this missed package delivery text a scam?</strong><span>A text says your package is on hold until you confirm your address or pay a small redelivery fee. How the fake package delivery text works and what to do.</span></a>
+          <a class="hub-card" href="/blog/fake-bank-fraud-alert-text-scam/"><strong>Is this bank fraud alert text a scam?</strong><span>A text warns of suspicious activity on your bank account, then the 'fraud department' calls. How the fake bank fraud alert scam works and what to do.</span></a>
+          <a class="hub-card" href="/blog/phantom-hacker-scam-what-to-do/"><strong>Phantom hacker scam: what to do &mdash; and how to find out who's behind it</strong><span>A caller warns a hacker is draining your accounts and says to move your money to a safe account. Why it's a scam, what to do right now &mdash; and how an OSINT investigator can help identify who's really behind the call.</span></a>
+          <a class="hub-card" href="/blog/is-this-jury-duty-warrant-call-a-scam/"><strong>Is this jury duty warrant call a scam?</strong><span>A caller says you missed jury duty and a warrant is out for your arrest unless you pay now. Why it's a scam, what to do on the call, and how to report it.</span></a>
+          <a class="hub-card" href="/blog/is-this-wrong-number-text-a-scam/"><strong>Is this &ldquo;wrong number&rdquo; text the start of a scam?</strong><span>A stranger texts you by &lsquo;accident,&rsquo; then keeps chatting. Here's why wrong number texts aren't misfires, what to do if you replied, and how a friendly conversation turns into a crypto investment scam.</span></a>
+          <a class="hub-card" href="/blog/is-grandchild-in-jail-call-a-scam/"><strong>Is the &quot;your grandchild is in jail&quot; phone call a scam?</strong><span>A grandchild calls from jail needing bail money fast, and begs you not to tell their parents. Here's how to tell if the call is a scam, what gives it away, and what to do before you pay.</span></a>
+          <a class="hub-card" href="/blog/ai-voice-cloning-scam-sent-money/"><strong>What to do if you sent money to an AI voice cloning scam</strong><span>You heard their voice and sent the money before you could think. Here's what to do in the first 48 hours after an AI voice cloning scam, and how to spot the recovery scam that comes next.</span></a>
+          <a class="hub-card" href="/blog/is-this-youre-invited-text-a-scam/"><strong>Is this &lsquo;You&rsquo;re invited&rsquo; party invitation text a scam?</strong><span>You got a text or email inviting you to a party from Evite or Paperless Post, and it wants you to log in. Here's how to tell if it's a phishing scam and what to do if you already signed in.</span></a>
+          <a class="hub-card" href="/blog/geek-squad-renewal-email-scam/"><strong>Is this Geek Squad renewal email a scam?</strong><span>A clean-looking Geek Squad renewal invoice for $349 lands in your inbox. You never signed up. Here is what the email is actually trying to do, and what to do in the next ten minutes.</span></a>
+          <a class="hub-card" href="/blog/fake-toll-dmv-text-scam/"><strong>How to spot the fake &lsquo;unpaid toll&rsquo; or DMV text scam</strong><span>An unpaid toll text says you owe $6.99 by tomorrow. A fake DMV text says your license is about to be suspended. Here&rsquo;s how to spot both, and what to do if you&rsquo;ve already tapped the link.</span></a>
+          <a class="hub-card" href="/blog/fake-job-offer-text-scam/"><strong>The Fake Job Offer That Starts With a Text</strong><span>A friendly recruiter texts you out of the blue with a remote job that pays well. Here's how the task scam works, and what to do if you've already replied.</span></a>
+        </div>
+
+        <h2>Need more than a guide?</h2>
+        <p>If your situation doesn&rsquo;t fit neatly into one of these, or you need to know who is behind an account, <a href="/investigation-help">see how our flat-fee investigation help works</a>, or text <a href="sms:+13043703004">(304) 370-3004</a>. No judgment, and nothing is shared without your say.</p>
+
+        <p style="color:var(--quiet);font-size:15px">Other topics: <a href="/guides/sextortion-and-image-abuse/">Sextortion & image abuse</a> &middot; <a href="/guides/crypto-scams/">Crypto scams</a> &middot; <a href="/guides/online-harassment-and-stalking/">Harassment & stalking</a> &middot; <a href="/guides/identity-theft/">Identity theft</a> &middot; <a href="/guides/hacked-accounts/">Hacked accounts</a> &middot; <a href="/guides/impersonation-and-catfishing/">Impersonation & catfishing</a> &middot; <a href="/guides/money-and-shopping-scams/">Payment & shopping scams</a></p>
+        <div class="post-footer-nav">
+          <a href="/guides/">&larr; All topics</a>
+          <a href="/blog/">All guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13043703004">(304) 370-3004</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
