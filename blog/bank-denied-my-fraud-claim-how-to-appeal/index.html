@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bank denied your fraud claim? How to push back | GCCI</title>
+  <meta name="description" content="Your bank denied your fraud or unauthorized transfer claim. How to read the denial, request the documents, write a reply, and escalate to regulators." />
+  <link rel="canonical" href="https://gcci.io/blog/bank-denied-my-fraud-claim-how-to-appeal/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Bank denied your fraud claim? How to push back" />
+  <meta property="og:description" content="Your bank denied your fraud or unauthorized transfer claim. How to read the denial, request the documents, write a reply, and escalate to regulators." />
+  <meta property="og:url" content="https://gcci.io/blog/bank-denied-my-fraud-claim-how-to-appeal/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bank denied your fraud claim? How to push back" />
+  <meta name="twitter:description" content="Your bank denied your fraud or unauthorized transfer claim. How to read the denial, request the documents, write a reply, and escalate to regulators." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    article h3 { margin:26px 0 8px; font-size:19px; line-height:1.35; letter-spacing:-.01em; color:var(--text); }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Bank denied your fraud claim? How to push back","description":"Your bank denied your fraud or unauthorized transfer claim. How to read the denial, request the documents, write a reply, and escalate to regulators.","datePublished":"2026-12-14","author":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/about"},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/","logo":{"@type":"ImageObject","url":"https://gcci.io/apple-touch-icon.png"}},"url":"https://gcci.io/blog/bank-denied-my-fraud-claim-how-to-appeal/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/bank-denied-my-fraud-claim-how-to-appeal/"},"image":"https://gcci.io/og-image.png","dateModified":"2026-12-14"}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">December 14, 2026 &middot; Scam recovery</div>
+        <h1>Bank denied your fraud claim? How to push back</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Gus &amp; Co. Cyber Investigations</a></p>
+
+                <p>You did what you were supposed to do. You saw money leave your account that you didn&rsquo;t send, you called your bank, you filed the claim. Then a letter or an app message arrived saying the investigation found &ldquo;no error&rdquo; and your claim was denied. If the bank had given you a temporary credit, it may be about to take it back.</p>
+
+        <p>A denial feels final. It often isn&rsquo;t. For electronic transfers out of a bank account, such as debit card purchases, ATM withdrawals, online transfers, and payment app transfers linked to your account, banks have to follow a specific federal error-resolution process, and a denial has to meet certain requirements too.</p>
+
+        <h2>First, read what the denial actually says</h2>
+
+        <p>Under the Consumer Financial Protection Bureau&rsquo;s rules for electronic transfers (<a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/11/" target="_blank" rel="noopener">Regulation E, section 1005.11</a>), when a bank decides no error occurred, its report to you must include a written explanation of its findings and must tell you that you have the right to ask for the documents it relied on. If you ask, it must promptly send you copies.</p>
+
+        <p>So before you do anything else, find two things in your letter: the reason given, and the line about requesting documents. If the letter only says something vague like &ldquo;we were unable to validate your claim&rdquo; with no explanation, write that down. That gap is worth raising with the bank and with regulators.</p>
+
+        <p>If you had received a provisional credit, the bank also has to tell you the date and amount it will debit back, and for five business days after that notice it must keep honoring checks and preauthorized payments you had already written against that money, without overdraft fees, as long as it would have paid them had the credit stayed.</p>
+
+        <h2>Match the reason to your next move</h2>
+
+        <h3>If the bank says you authorized it because you shared a code or login</h3>
+        <p>This is the denial most worth challenging. The CFPB&rsquo;s <a href="https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/" target="_blank" rel="noopener">electronic fund transfer FAQs</a> say that when a third party tricks you into handing over account access, for example a caller pretending to be your bank who gets your login or a texted code, the transfers that person makes are unauthorized under Regulation E. The same FAQs say a person fraudulently induced into giving account information has not &ldquo;furnished an access device,&rdquo; and that your carelessness does not increase your liability. If your letter leans on &ldquo;you gave out your code,&rdquo; quote those FAQs back in your reply.</p>
+
+        <h3>If the bank says you reported too late</h3>
+        <p>Check the dates yourself. You generally have 60 days after the bank sent the statement that first showed the problem transfer. Late reporting mainly affects your liability for transfers that happened after that window, not necessarily the earlier ones. Lay out the timeline: the statement date, the date you first called, and any reference number.</p>
+
+        <h3>If the bank says the activity came from your device or location</h3>
+        <p>Ask for the documents. If someone had remote access to your computer or took over your phone number, the activity can look like it came from you. Our posts on <a href="/blog/gave-scammer-remote-access-to-computer/">giving a scammer remote access</a> and <a href="/blog/bank-account-hacked-what-to-do/">a hacked bank account</a> explain how that happens.</p>
+
+        <h3>If you sent the money yourself because you were deceived</h3>
+        <p>If you typed in the payment and pressed send to someone who lied to you, it is generally harder to treat as an unauthorized transfer, because the federal definition centers on someone other than you starting the transfer. You can still ask the bank to reconsider, ask whether the payment network offers any scam reimbursement, and report the crime. Our <a href="/blog/zelle-sent-money-to-scammer/">Zelle guide</a> covers that difference in more detail.</p>
+
+        <h3>If it was a credit card charge</h3>
+        <p>Credit card disputes follow a different federal law with its own steps and deadlines. Your reply still works the same way: ask for the reason and the records, and respond in writing.</p>
+
+        <!-- CASEWORK: spot for a short "From our casework" note -->
+
+        <h2>What to say when you call to ask for the documents</h2>
+
+        <p>Call the number on the back of your card or on the bank&rsquo;s official site, and follow up in writing. You can read this nearly word for word:</p>
+
+        <p style="border-left:3px solid var(--accent);padding:6px 0 6px 16px;color:var(--muted)">&ldquo;Hi, I received a denial on my error claim, reference number [number], dated [date]. I&rsquo;m requesting copies of the documents the bank relied on to decide that no error occurred, as I&rsquo;m entitled to under Regulation E. I&rsquo;d also like the written explanation of your findings if it wasn&rsquo;t included. I still dispute these transfers, and I&rsquo;ll be sending additional information in writing. Can you tell me the best mailing address or secure message channel for that, and whether you can note on my file that I&rsquo;ve asked for reconsideration?&rdquo;</p>
+
+        <p>Note the representative&rsquo;s name and the time, then send the same request through secure message or certified mail so there is a paper trail.</p>
+
+        <h2>Writing your reconsideration letter</h2>
+
+        <p>Keep it short and factual. One page is plenty. Include your name, account number (last four digits are fine in an email), the claim reference number, the dates and amounts of each transfer you dispute, and one sentence for each: &ldquo;I did not make or approve this transfer.&rdquo;</p>
+
+        <p>Then explain what actually happened in plain order. &ldquo;On [date], a caller said he was from the bank&rsquo;s fraud team. He asked me to read back a code sent to my phone. Within minutes, three transfers left my account.&rdquo; Attach anything that supports it: screenshots of the texts or call log, a police report or <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">FTC report</a> number, an <a href="https://www.ic3.gov/" target="_blank" rel="noopener">IC3</a> complaint, and any record of a password reset or new device you didn&rsquo;t set up. Our <a href="/blog/preserve-evidence/">evidence guide</a> explains how to capture these cleanly.</p>
+
+        <p>One useful detail from the CFPB FAQs: a bank cannot require a police report as a condition of starting or finishing its investigation. Filing one can still strengthen your case. It just can&rsquo;t be used as a reason to stall you.</p>
+
+        <h2>A realistic timeline after a denial</h2>
+
+        <p>Here is how it usually unfolds, as a typical case rather than any one person&rsquo;s story. The denial arrives, and the notice of when any provisional credit will be pulled back comes with it or shortly after. You request documents the same week. If a couple of weeks pass with nothing, follow up in writing and mention the earlier date.</p>
+
+        <p>Once you have the documents, send your reconsideration letter. If the bank stands by its denial or doesn&rsquo;t respond, file a complaint with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a>. The CFPB sends it to the bank, the bank responds through the system, and you can see and comment on that response. National banks are also overseen by the OCC through <a href="https://www.helpwithmybank.gov/" target="_blank" rel="noopener">HelpWithMyBank.gov</a>, and credit unions by the NCUA.</p>
+
+        <p>If a large amount is involved and the bank still won&rsquo;t move, a consumer protection attorney can tell you whether you have a legal claim. If your case needs evidence for court, such as expert testimony or litigation support, we can refer you to <a href="https://rexxfield.com/" target="_blank" rel="noopener">Rexxfield Technologies</a>.</p>
+
+        <h2>Common questions</h2>
+
+        <h3>Can I appeal a bank fraud claim denial?</h3>
+        <p>There is no single formal appeals process that every bank uses, but you can ask for reconsideration in writing, ask for the documents behind the decision, and submit new information. If they won&rsquo;t, a regulator complaint is the next step.</p>
+
+        <h3>Can the bank take back my provisional credit?</h3>
+        <p>Yes, if it concludes no error occurred. It must first tell you the date and amount, and for five business days after that notice it has to honor checks and preauthorized payments you made against those funds without overdraft charges, if it would have paid them otherwise.</p>
+
+        <h3>The bank says I gave the scammer my code, so it&rsquo;s my fault. Is that true?</h3>
+        <p>Not under the CFPB&rsquo;s reading of the rule. Its FAQs say transfers made by someone who fraudulently tricked you into sharing a code or login are unauthorized, and that negligence doesn&rsquo;t increase your liability. Cite that in writing and ask the bank to reconsider.</p>
+
+        <h3>Does filing a CFPB complaint actually help?</h3>
+        <p>It doesn&rsquo;t force a particular outcome, but the bank has to respond to it, and your claim gets looked at again with a regulator watching. Attach your timeline and the denial letter.</p>
+
+        <p>A denial is a decision, not a verdict on whether you were wronged. Ask for the reasons, put your side in writing, and keep going until someone outside the first desk has looked at it.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+<!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/zelle-sent-money-to-scammer/"><span class="rp-cat">Scam alert</span><span class="rp-title">What to do if you sent money to a scammer on Zelle</span></a></li>
+            <li><a href="/blog/unauthorized-charges-on-my-card-what-to-do/"><span class="rp-cat">Card fraud</span><span class="rp-title">Unauthorized card charges: how to dispute them</span></a></li>
+            <li><a href="/blog/bank-account-hacked-what-to-do/"><span class="rp-cat">Account takeover</span><span class="rp-title">What to do if your bank account was hacked</span></a></li>
+            <li><a href="/blog/gave-scammer-remote-access-to-computer/"><span class="rp-cat">Scam alert</span><span class="rp-title">What to do if you gave a scammer remote access to your computer</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/guides/money-and-shopping-scams/" data-hub>More payment &amp; shopping scams guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13049065142">(304) 906-5142</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
