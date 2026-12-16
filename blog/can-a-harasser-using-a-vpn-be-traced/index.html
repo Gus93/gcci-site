@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Can a harasser using a VPN be traced? | GCCI</title>
+  <meta name="description" content="A VPN hides a harasser&rsquo;s IP address, not everything else. What can still identify them, who can get the records, and how long a trace takes." />
+  <link rel="canonical" href="https://gcci.io/blog/can-a-harasser-using-a-vpn-be-traced/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GCCI" />
+  <meta property="og:title" content="Can a harasser using a VPN be traced?" />
+  <meta property="og:description" content="A VPN hides a harasser&rsquo;s IP address, not everything else. What can still identify them, who can get the records, and how long a trace takes." />
+  <meta property="og:url" content="https://gcci.io/blog/can-a-harasser-using-a-vpn-be-traced/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://gcci.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://gcci.io/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Can a harasser using a VPN be traced?" />
+  <meta name="twitter:description" content="A VPN hides a harasser&rsquo;s IP address, not everything else. What can still identify them, who can get the records, and how long a trace takes." />
+  <meta name="theme-color" content="#d6a14a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111315;
+      --text: #f4f1eb;
+      --muted: #c9c2b8;
+      --quiet: #948b81;
+      --line: rgba(255,255,255,.11);
+      --accent: #d6a14a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(214,161,74,.08), transparent 32rem),
+        var(--bg);
+      line-height: 1.75;
+      font-size: 18px;
+      padding-bottom: 96px;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #e0ae5c; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav-container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position:absolute; top:-120px; left:16px; background:var(--accent); color:#17130c; padding:10px 14px; border-radius:10px; z-index:1000; }
+    .skip-link:focus { top:16px; }
+
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(17,19,21,.78); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.02em; color:var(--text); }
+    .brand-mark { width:36px; height:36px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(214,161,74,.95), rgba(214,161,74,.45)); color:#18120b; font-weight:800; box-shadow:0 12px 30px rgba(214,161,74,.17); }
+    .nav-links { display:flex; align-items:center; gap:10px; }
+    .nav-link, .quick-exit {
+      appearance:none; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.04); color:var(--muted); padding:10px 14px; text-decoration:none; font:inherit; font-size:14px; cursor:pointer;
+      transition: transform .12s, background .12s, border-color .12s, color .12s;
+    }
+    .nav-link:hover, .quick-exit:hover { color:var(--text); border-color:rgba(214,161,74,.45); background:rgba(214,161,74,.09); }
+    .quick-exit { color:#f3b8b8; border-color:rgba(226,100,100,.4); }
+    .quick-exit:hover { color:#fff; border-color:rgba(226,100,100,.7); background:rgba(226,100,100,.12); }
+
+    article { padding: 56px 0 0; }
+    .back-link { display:inline-block; color:var(--quiet); text-decoration:none; font-size:14px; margin-bottom:24px; }
+    .back-link:hover { color:var(--accent); }
+    .post-meta { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { margin:0 0 24px; font-size:clamp(32px,5vw,46px); line-height:1.1; letter-spacing:-.025em; font-weight:760; }
+    h2 { margin:38px 0 14px; font-size:24px; letter-spacing:-.015em; }
+    article h3 { margin:26px 0 8px; font-size:19px; line-height:1.35; letter-spacing:-.01em; color:var(--text); }
+    p { margin:0 0 18px; color:#ece6d8; }
+    ul { margin:0 0 22px; padding-left:24px; color:#ece6d8; }
+    ul li { margin-bottom:8px; }
+    .signature { color:var(--quiet); margin-top:36px; }
+
+    .post-footer-nav {
+      margin-top:48px; padding-top:24px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      color:var(--quiet); font-size:14px;
+    }
+    .post-footer-nav a { color:var(--accent); text-decoration:none; }
+    .post-footer-nav a:hover { color:#e0ae5c; }
+
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--quiet); font-size:14px; margin-top:64px; }
+    .footer-row { width: min(1120px, calc(100% - 40px)); margin: 0 auto; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+
+    @media (max-width: 680px) {
+      body { font-size:17px; }
+      .nav-link { display:none; }
+      h1 { font-size:clamp(28px,8vw,40px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Can a harasser using a VPN be traced?","description":"A VPN hides a harasser’s IP address, not everything else. What can still identify them, who can get the records, and how long a trace takes.","datePublished":"2026-12-16","author":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/about"},"publisher":{"@type":"Organization","name":"Gus & Co. Cyber Investigations","url":"https://gcci.io/","logo":{"@type":"ImageObject","url":"https://gcci.io/apple-touch-icon.png"}},"url":"https://gcci.io/blog/can-a-harasser-using-a-vpn-be-traced/","mainEntityOfPage":{"@type":"WebPage","@id":"https://gcci.io/blog/can-a-harasser-using-a-vpn-be-traced/"},"image":"https://gcci.io/og-image.png","dateModified":"2026-12-16"}</script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header aria-label="Site header">
+    <div class="nav-container nav">
+      <a class="brand" href="/" aria-label="GCCI home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>GCCI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/guides/">Guides</a>
+        <a class="nav-link" href="/blog/">Blog</a>
+        <button class="quick-exit" type="button" title="Instantly hides this page" aria-label="Quick Exit">Quick Exit</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container">
+        <a class="back-link" href="/blog/">&larr; All posts</a>
+        <div class="post-meta">December 16, 2026 &middot; Online harassment</div>
+        <h1>Can a harasser using a VPN be traced?</h1>
+        <p class="byline" style="color:#948b81;font-size:14px;margin:-6px 0 22px">By <a href="/about">Gus &amp; Co. Cyber Investigations</a></p>
+
+                <p>Maybe you finally reported the account that won&rsquo;t leave you alone, and someone told you not to get your hopes up because the person is &ldquo;probably using a VPN.&rdquo; Either way, it lands as a verdict: they can&rsquo;t be found, so nothing you do matters.</p>
+
+        <p>That&rsquo;s only partly true. A VPN changes one thing. It hides the harasser&rsquo;s home internet address from the apps and websites they use. It doesn&rsquo;t erase the account they created, the email or phone number they verified it with, the device they typed on, the way they paid for anything, or the habits they carry from one account to the next. Whether someone can be traced depends far more on those than on the VPN.</p>
+
+        <h2>What a VPN actually hides</h2>
+
+        <p>When someone connects through a VPN, the platform records the address of the VPN&rsquo;s server instead of the person&rsquo;s own connection. So when Instagram or Gmail logs a sign-in, the address on file points to a data center, often in another city or country. That is the link a VPN breaks: the straight line from a login record to a home internet account with a name on the bill.</p>
+
+        <p>Everything the person handed over themselves is still there. The platform keeps the sign-up email and phone number, the recovery details, information about the device and browser, and the date and time of each login. The VPN company sees the real connection coming in. Whether it keeps any record of that depends on the provider and the country it operates in, and many advertise that they keep none.</p>
+
+        <h2>Where VPN users usually slip</h2>
+
+        <p>Staying hidden takes discipline every single time, and people who harass someone for weeks or months rarely manage it. A phone app reconnects on cellular data when the VPN drops for a moment. A fake account gets a recovery email that was set up years ago for something else. The same phone or laptop is used for the real account and the fake one. Someone pays for a boosted post, a verification badge, or the VPN subscription itself. Messages carry the same pet phrases as the person&rsquo;s real posts.</p>
+
+        <p>Only one of those records has to point somewhere real. A single login without the VPN, sitting among hundreds that went through it, can be the one that matters. That is why a careful request asks for the login history over the whole period of the harassment, not just the most recent sign-in.</p>
+
+        <!-- CASEWORK: spot for a short "From our casework" note -->
+
+        <h2>Who can get the records, and how</h2>
+
+        <p>Platforms do not hand login records to the person being harassed, however clear the case. Meta&rsquo;s guidelines for law enforcement say plainly that users do not have access to historical IP information without legal process, and other major platforms work the same way. There are two doors to those records.</p>
+
+        <p>The first is a criminal case. Meta&rsquo;s published guidelines describe the tiers: a subpoena issued in an official criminal investigation can compel basic subscriber records, which may include a name, email addresses, length of service, and a recent login or logout IP address if available. A court order under federal law can reach more, including message headers and IP addresses beyond the basics. The contents of messages require a search warrant.</p>
+
+        <p>The second is a civil case. Even before you know who the person is, a lawyer can file against an unnamed &ldquo;John Doe&rdquo; defendant and ask the court for permission to subpoena platforms for account records. It doesn&rsquo;t depend on police making your case a priority.</p>
+
+        <p>With a VPN in the picture, the first response often comes back with a data-center address. That&rsquo;s a fork, not a dead end. The next request can go to the VPN provider if it is reachable and keeps records, or the case turns to the other identifiers: the phone number goes to the carrier, the recovery email to its provider, a payment to the processor.</p>
+
+        <h2>What a typical trace looks like over time</h2>
+
+        <p>This is a typical pattern, not any one client&rsquo;s case. In the first days after a report, the most important step is preservation. Meta says it will preserve account records for 90 days in connection with an official criminal investigation while formal legal process is prepared, and that it does not retain data for law enforcement unless a valid preservation request arrives before the user deletes the content. Ask the officer early whether a preservation request will go out, and ask again if you don&rsquo;t hear.</p>
+
+        <p>Over the following weeks, legal process is drafted, approved, sent, and answered. Platform responses commonly take weeks rather than days. If the records point to a VPN or another service, a second round of requests begins, and each hop repeats the wait. A case that runs through two or three hops can take months. Slow is normal.</p>
+
+        <h2>A decision guide for where you are now</h2>
+
+        <p><strong>If there are threats of violence, or you believe you&rsquo;re in danger:</strong> call the police now and say so directly. Platforms have emergency disclosure channels for imminent risk of death or serious injury, and only law enforcement can use them. Our guide to <a href="/blog/how-to-file-a-police-report-for-online-harassment/">filing a police report for online harassment</a> covers what to bring.</p>
+
+        <p><strong>If it&rsquo;s relentless but not threatening, and police haven&rsquo;t taken it up:</strong> keep preserving everything and look at the civil route, including a protective order where your state allows one for online conduct.</p>
+
+        <p><strong>If they keep creating new accounts after each ban:</strong> report every one, and keep a single list linking all of them. Patterns across accounts are evidence. See <a href="/blog/someone-keeps-making-new-accounts-to-harass-me/">what to do when they keep making new accounts</a>.</p>
+
+        <p><strong>If you think you know who it is:</strong> don&rsquo;t confront them and don&rsquo;t post your suspicion publicly. Write down why you suspect them, with dates. A written basis helps an officer or investigator test it properly; a public accusation can hurt an innocent person and your case.</p>
+
+        <p><strong>If someone offers to &ldquo;hack the VPN&rdquo; or trace them for an upfront fee:</strong> treat it as a scam. Real tracing runs through records and legal process. Our post on <a href="/blog/how-to-find-a-scammers-identity/">how identities are actually found</a> explains what you can search yourself and what needs a court.</p>
+
+        <h2>What makes a trace possible from your side</h2>
+
+        <p>Every request someone sends a platform needs precise identifiers, and you&rsquo;re the one holding them. Save the profile link as well as the username, because usernames change and the underlying account doesn&rsquo;t. Note dates and times of messages with your time zone. If emails are involved, keep the originals rather than forwards so the headers survive. Capture before you block, since blocking can hide the history from your view.</p>
+
+        <p>If you&rsquo;d like help organizing that into something police or a lawyer can act on, that is the work we do. And if your case needs evidence for court, such as expert testimony or litigation support, we can refer you to <a href="https://rexxfield.com/" target="_blank" rel="noopener">Rexxfield Technologies</a>.</p>
+
+        <h2>Common questions</h2>
+
+        <h3>Can police trace someone who uses a VPN?</h3>
+        <p>Sometimes. The VPN hides one data point, the login address, but police can still request the account&rsquo;s sign-up details, phone number, recovery email, and full login history. Any login made without the VPN, or any identifier tied to a real person, can lead somewhere.</p>
+
+        <h3>Will Instagram or Facebook tell me who is behind an anonymous account?</h3>
+        <p>No. Platforms don&rsquo;t reveal account owners to other users. They respond to legal process from law enforcement, or to subpoenas in a court case. What you can do is report the account and preserve your own evidence so those requests have something precise to ask for.</p>
+
+        <h3>Do VPN companies give information to police?</h3>
+        <p>It varies by provider and country. Some keep little or no connection data, and some are based where U.S. legal process doesn&rsquo;t easily reach. That&rsquo;s why investigations usually lean on the other records the harasser left with the platform, the phone carrier, and payment services, rather than counting on the VPN.</p>
+
+        <h3>Is it worth reporting if they&rsquo;re using a VPN?</h3>
+        <p>Yes. Reports create a record, start the clock on preservation, and connect your case to others the same person may be targeting. A VPN makes tracing harder, not impossible, and nothing can be traced if it was never reported or saved.</p>
+
+        <p>&ldquo;They use a VPN&rdquo; describes one obstacle, not the whole case. Save what you have, ask for preservation early, and let the records the harasser couldn&rsquo;t hide do the work.</p>
+
+        <p class="signature">&mdash; Gus</p>
+
+<!-- RELATED-POSTS:START (auto-generated) -->
+        <style>.related-posts{margin:44px 0 4px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.related-posts h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted,#9a958c);margin:0 0 16px;font-weight:700}.related-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}@media(min-width:640px){.related-posts ul{grid-template-columns:1fr 1fr}}.related-posts a{display:block;text-decoration:none;color:inherit;padding:13px 15px;border:1px solid rgba(255,255,255,.10);border-radius:11px;transition:border-color .15s}.related-posts a:hover{border-color:var(--accent,#d6a14a)}.related-posts .rp-cat{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent,#d6a14a);margin-bottom:5px}.related-posts .rp-title{font-size:15px;line-height:1.35}</style>
+        <nav class="related-posts" aria-label="Related articles">
+          <h2>Related reading</h2>
+          <ul>
+            <li><a href="/blog/someone-keeps-making-new-accounts-to-harass-me/"><span class="rp-cat">Online harassment</span><span class="rp-title">They keep making new accounts to harass you</span></a></li>
+            <li><a href="/blog/how-to-find-a-scammers-identity/"><span class="rp-cat">Guide</span><span class="rp-title">How to find a scammer&rsquo;s identity</span></a></li>
+            <li><a href="/blog/how-to-file-a-police-report-for-online-harassment/"><span class="rp-cat">Harassment</span><span class="rp-title">How to file a police report for online harassment</span></a></li>
+            <li><a href="/blog/preserve-evidence/"><span class="rp-cat">How-to guide</span><span class="rp-title">How to Preserve Evidence in the First 24 Hours</span></a></li>
+          </ul>
+        </nav>
+        <!-- RELATED-POSTS:END -->
+
+        <div class="post-footer-nav">
+          <a href="/blog/">&larr; All posts</a>
+          <a href="/guides/online-harassment-and-stalking/" data-hub>More harassment & stalking guides &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <div>GCCI | Cyber Crime Help</div>
+      <div>If you&rsquo;re unsure where to start, text <a href="sms:+13049065142">(304) 906-5142</a> or email <a href="mailto:Gus@gcci.io">Gus@gcci.io</a>.</div>
+      <div>Gus &amp; Co. Cyber Investigations is an independent initiative working alongside Rexxfield Technologies.</div>
+    </div>
+  <div style="width:min(1120px,calc(100% - 40px));margin:14px auto 0;text-align:center;color:var(--quiet);font-size:13px;"><a href="/about" style="color:var(--muted);text-decoration:none;">About</a> &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;">Terms</a></div>
+  </footer>
+
+  <script>
+    const QUICK_EXIT_URL = "https://www.google.com";
+    const exitNow = () => { window.location.replace(QUICK_EXIT_URL); };
+    document.querySelectorAll(".quick-exit").forEach(b => b.addEventListener("click", exitNow));
+    let escPresses = 0, escTimer;
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      escPresses += 1;
+      clearTimeout(escTimer);
+      if (escPresses >= 2) exitNow();
+      escTimer = setTimeout(() => { escPresses = 0; }, 900);
+    });
+  </script>
+</body>
+</html>
